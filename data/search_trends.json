@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:05:47.729004",
+  "generated_at": "2026-11-29T01:52:28.767777",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -1148,17 +1148,32 @@
       "total_suggestions": 10,
       "top_suggestions": [
         "google ai pro",
+        "google ai studio",
         "google ai",
         "google ai pro 半額キャンペーン",
-        "google ai studio",
-        "google ai pro 半額 キャンペーン 新規",
-        "google ai plus",
-        "google ai ブラックフライデー",
         "google ai pro ブラック フライデー",
-        "google ai pro キャンペーン",
-        "google ai pro black friday"
+        "google ai plus",
+        "google aiモード",
+        "google ai pro 半額 キャンペーン 新規",
+        "google ai ブラックフライデー",
+        "google ai ultra"
       ],
-      "title_optimization_opportunities": [],
+      "title_optimization_opportunities": [
+        {
+          "query": "google aiモード",
+          "intent": "metric_cost_spec",
+          "missing_in_title": [
+            "モード"
+          ]
+        },
+        {
+          "query": "google ai ultra",
+          "intent": "metric_cost_spec",
+          "missing_in_title": [
+            "ultra"
+          ]
+        }
+      ],
       "uncovered_content_gaps": [
         {
           "query": "google ai pro 半額キャンペーン",
@@ -1166,28 +1181,6 @@
           "missing_in_body": [
             "半額",
             "キャンペーン"
-          ]
-        },
-        {
-          "query": "google ai pro 半額 キャンペーン 新規",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "半額",
-            "キャンペーン"
-          ]
-        },
-        {
-          "query": "google ai plus",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "plus"
-          ]
-        },
-        {
-          "query": "google ai ブラックフライデー",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "ブラックフライデー"
           ]
         },
         {
@@ -1199,18 +1192,25 @@
           ]
         },
         {
-          "query": "google ai pro キャンペーン",
+          "query": "google ai plus",
           "intent": "metric_cost_spec",
           "missing_in_body": [
+            "plus"
+          ]
+        },
+        {
+          "query": "google ai pro 半額 キャンペーン 新規",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "半額",
             "キャンペーン"
           ]
         },
         {
-          "query": "google ai pro black friday",
+          "query": "google ai ブラックフライデー",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "black",
-            "friday"
+            "ブラックフライデー"
           ]
         }
       ]
@@ -2481,135 +2481,135 @@
   "zenn_daily_trending": [
     {
       "title": "著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話",
-      "liked_count": 179,
+      "liked_count": 185,
       "comments_count": 0,
       "url": "https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7",
       "published_at": "2026-11-23"
     },
     {
-      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
-      "liked_count": 50,
-      "comments_count": 1,
-      "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
-      "published_at": "2026-11-26"
-    },
-    {
-      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
-      "liked_count": 22,
-      "comments_count": 0,
-      "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
-      "published_at": "2026-11-27"
-    },
-    {
       "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-      "liked_count": 19,
+      "liked_count": 44,
       "comments_count": 0,
       "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
       "published_at": "2026-11-27"
     },
     {
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "liked_count": 36,
+      "comments_count": 0,
+      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "published_at": "2026-11-28"
+    },
+    {
       "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
-      "liked_count": 101,
+      "liked_count": 106,
       "comments_count": 2,
       "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
       "published_at": "2026-11-24"
     },
     {
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "liked_count": 62,
-      "comments_count": 0,
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "published_at": "2026-11-25"
-    },
-    {
-      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
-      "liked_count": 36,
-      "comments_count": 1,
-      "url": "https://zenn.dev/codehex/articles/33bc6ee330b880",
-      "published_at": "2026-11-25"
-    },
-    {
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
-      "liked_count": 31,
+      "liked_count": 46,
       "comments_count": 0,
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
       "published_at": "2026-11-26"
     },
     {
-      "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
-      "liked_count": 5,
+      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
+      "liked_count": 57,
+      "comments_count": 1,
+      "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
+      "published_at": "2026-11-26"
+    },
+    {
+      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+      "liked_count": 14,
       "comments_count": 0,
-      "url": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
+      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+      "published_at": "2026-11-28"
+    },
+    {
+      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+      "liked_count": 29,
+      "comments_count": 0,
+      "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
       "published_at": "2026-11-27"
     },
     {
-      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
-      "liked_count": 8,
-      "comments_count": 0,
-      "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-      "published_at": "2026-11-27"
+      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
+      "liked_count": 40,
+      "comments_count": 1,
+      "url": "https://zenn.dev/codehex/articles/33bc6ee330b880",
+      "published_at": "2026-11-25"
+    },
+    {
+      "title": "アウトプットの「質」ってじゃあなんなんだよ",
+      "liked_count": 66,
+      "comments_count": 1,
+      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
+      "published_at": "2026-11-25"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "points": 445,
-      "num_comments": 232,
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+      "title": "Audible removes download option for purchased audiobooks",
+      "points": 1093,
+      "num_comments": 429,
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
     },
     {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "points": 406,
-      "num_comments": 267,
-      "url": "https://neuralnetworksanddeeplearning.com/"
+      "title": "Farewell",
+      "points": 1024,
+      "num_comments": 411,
+      "url": "https://github.com/p-e-w/heretic/issues/601"
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "points": 342,
-      "num_comments": 222,
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "points": 917,
+      "num_comments": 351,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
     },
     {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "points": 333,
-      "num_comments": 115,
-      "url": "https://bouncemarket.minhanhday.com/"
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "points": 640,
+      "num_comments": 257,
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
     },
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "points": 286,
-      "num_comments": 158,
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "points": 294,
+      "num_comments": 100,
+      "url": "https://tinysfo.com/"
     },
     {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "points": 240,
+      "title": "Gmail \"Send as\" ends January 2027",
+      "points": 273,
+      "num_comments": 183,
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "points": 262,
+      "num_comments": 86,
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "title": "Diablo II",
+      "points": 251,
+      "num_comments": 92,
+      "url": "https://www.filfre.net/2026/11/diablo-ii/"
+    },
+    {
+      "title": "Computer Disease (2020)",
+      "points": 200,
       "num_comments": 76,
-      "url": "https://github.com/convex/convex-backend-skill/issues/64"
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
     },
     {
-      "title": "False computer-checked proofs",
-      "points": 192,
-      "num_comments": 76,
-      "url": "https://cr.yp.to/proofs/falseccp.html"
-    },
-    {
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "points": 188,
-      "num_comments": 57,
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "points": 153,
-      "num_comments": 55,
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
-    },
-    {
-      "title": "Citroën Hydraulic System",
-      "points": 142,
-      "num_comments": 50,
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html"
+      "title": "PocketBase has moved off GitHub",
+      "points": 170,
+      "num_comments": 68,
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872"
     }
   ]
 }
