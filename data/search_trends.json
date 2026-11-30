@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:52:28.767777",
+  "generated_at": "2026-11-30T02:27:25.264370",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -1151,12 +1151,12 @@
         "google ai studio",
         "google ai",
         "google ai pro 半額キャンペーン",
-        "google ai pro ブラック フライデー",
         "google ai plus",
+        "google ai pro ブラック フライデー",
         "google aiモード",
+        "google ai ultra",
         "google ai pro 半額 キャンペーン 新規",
-        "google ai ブラックフライデー",
-        "google ai ultra"
+        "google ai プラン"
       ],
       "title_optimization_opportunities": [
         {
@@ -1184,18 +1184,18 @@
           ]
         },
         {
+          "query": "google ai plus",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "plus"
+          ]
+        },
+        {
           "query": "google ai pro ブラック フライデー",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "ブラック",
             "フライデー"
-          ]
-        },
-        {
-          "query": "google ai plus",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "plus"
           ]
         },
         {
@@ -1207,10 +1207,10 @@
           ]
         },
         {
-          "query": "google ai ブラックフライデー",
+          "query": "google ai プラン",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "ブラックフライデー"
+            "プラン"
           ]
         }
       ]
@@ -2480,136 +2480,136 @@
   ],
   "zenn_daily_trending": [
     {
-      "title": "著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話",
-      "liked_count": 185,
-      "comments_count": 0,
-      "url": "https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7",
-      "published_at": "2026-11-23"
-    },
-    {
-      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-      "liked_count": 44,
-      "comments_count": 0,
-      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "published_at": "2026-11-27"
-    },
-    {
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
-      "liked_count": 36,
+      "liked_count": 90,
       "comments_count": 0,
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
       "published_at": "2026-11-28"
     },
     {
-      "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
-      "liked_count": 106,
-      "comments_count": 2,
-      "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
-      "published_at": "2026-11-24"
-    },
-    {
-      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
-      "liked_count": 46,
+      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
+      "liked_count": 55,
       "comments_count": 0,
-      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "published_at": "2026-11-26"
+      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
+      "published_at": "2026-11-27"
     },
     {
-      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
+      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
       "liked_count": 57,
-      "comments_count": 1,
-      "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
-      "published_at": "2026-11-26"
+      "comments_count": 0,
+      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
+      "published_at": "2026-11-25"
     },
     {
-      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-      "liked_count": 14,
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "liked_count": 17,
       "comments_count": 0,
-      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "published_at": "2026-11-28"
+    },
+    {
+      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+      "liked_count": 17,
+      "comments_count": 0,
+      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+      "published_at": "2026-11-29"
+    },
+    {
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "liked_count": 117,
+      "comments_count": 0,
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
       "published_at": "2026-11-28"
     },
     {
       "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
-      "liked_count": 29,
+      "liked_count": 34,
       "comments_count": 0,
       "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
       "published_at": "2026-11-27"
     },
     {
-      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
-      "liked_count": 40,
+      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
+      "liked_count": 58,
       "comments_count": 1,
-      "url": "https://zenn.dev/codehex/articles/33bc6ee330b880",
-      "published_at": "2026-11-25"
+      "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
+      "published_at": "2026-11-26"
     },
     {
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "liked_count": 66,
-      "comments_count": 1,
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "published_at": "2026-11-25"
+      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+      "liked_count": 56,
+      "comments_count": 0,
+      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+      "published_at": "2026-11-26"
+    },
+    {
+      "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
+      "liked_count": 112,
+      "comments_count": 2,
+      "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
+      "published_at": "2026-11-24"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "points": 1093,
-      "num_comments": 429,
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+      "title": "Why I can't sell you a €1 email inbox",
+      "points": 682,
+      "num_comments": 324,
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
     },
     {
-      "title": "Farewell",
-      "points": 1024,
-      "num_comments": 411,
-      "url": "https://github.com/p-e-w/heretic/issues/601"
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "points": 607,
+      "num_comments": 296,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
     },
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "points": 917,
-      "num_comments": 351,
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      "title": "If you want failover to work well, use it often",
+      "points": 302,
+      "num_comments": 79,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/"
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "points": 640,
-      "num_comments": 257,
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+      "title": "The Math Behind Counter-Strike Surfing",
+      "points": 297,
+      "num_comments": 50,
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing"
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "points": 294,
-      "num_comments": 100,
-      "url": "https://tinysfo.com/"
+      "title": "Banned from Google?",
+      "points": 270,
+      "num_comments": 124,
+      "url": "https://bannedfromgoogle.com/"
     },
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "points": 273,
-      "num_comments": 183,
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "points": 229,
+      "num_comments": 143,
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "points": 262,
-      "num_comments": 86,
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "points": 228,
+      "num_comments": 156,
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
     },
     {
-      "title": "Diablo II",
-      "points": 251,
-      "num_comments": 92,
-      "url": "https://www.filfre.net/2026/11/diablo-ii/"
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "points": 228,
+      "num_comments": 96,
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
     },
     {
-      "title": "Computer Disease (2020)",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
       "points": 200,
-      "num_comments": 76,
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+      "num_comments": 78,
+      "url": "https://github.com/abedegno/borland-reborn"
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "points": 170,
-      "num_comments": 68,
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "points": 197,
+      "num_comments": 97,
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
     }
   ]
 }
