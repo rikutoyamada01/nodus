@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:44:15.774705",
+  "generated_at": "2026-12-02T16:34:54.151717",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -1113,11 +1113,11 @@
         "google ai pro",
         "google ai plus",
         "google aiモード",
-        "google ai pro 半額キャンペーン",
         "google ai ultra",
-        "google ai pro ブラック フライデー",
+        "google ai プラン",
         "google ai 無料",
-        "google ai pro キャンペーン"
+        "google aiチャット",
+        "google ai studio 日本語"
       ],
       "title_optimization_opportunities": [
         {
@@ -1144,26 +1144,24 @@
           ]
         },
         {
-          "query": "google ai pro 半額キャンペーン",
+          "query": "google ai プラン",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "半額",
-            "キャンペーン"
+            "プラン"
           ]
         },
         {
-          "query": "google ai pro ブラック フライデー",
+          "query": "google aiチャット",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "ブラック",
-            "フライデー"
+            "チャット"
           ]
         },
         {
-          "query": "google ai pro キャンペーン",
+          "query": "google ai studio 日本語",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "キャンペーン"
+            "日本語"
           ]
         }
       ]
@@ -2429,135 +2427,135 @@
   "zenn_daily_trending": [
     {
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-      "liked_count": 134,
+      "liked_count": 171,
       "comments_count": 2,
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
       "published_at": "2026-11-30"
     },
     {
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "liked_count": 94,
+      "comments_count": 0,
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "published_at": "2026-12-01"
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "liked_count": 29,
+      "comments_count": 0,
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "published_at": "2026-12-02"
+    },
+    {
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "liked_count": 29,
+      "comments_count": 0,
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "published_at": "2026-12-02"
+    },
+    {
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
-      "liked_count": 137,
+      "liked_count": 153,
       "comments_count": 0,
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
       "published_at": "2026-11-28"
     },
     {
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "liked_count": 41,
+      "comments_count": 0,
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "published_at": "2026-12-01"
+    },
+    {
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "liked_count": 20,
+      "comments_count": 0,
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "published_at": "2026-12-02"
+    },
+    {
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
       "liked_count": 22,
       "comments_count": 0,
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "published_at": "2026-11-30"
-    },
-    {
-      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
-      "liked_count": 24,
-      "comments_count": 0,
-      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "published_at": "2026-11-30"
-    },
-    {
-      "title": "エージェントと画面の間に AG-UI を推す理由",
-      "liked_count": 27,
-      "comments_count": 0,
-      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "published_at": "2026-11-30"
-    },
-    {
-      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
-      "liked_count": 19,
-      "comments_count": 0,
-      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
-      "published_at": "2026-11-30"
-    },
-    {
-      "title": "ルールを増やすな、検証を自動化しろ",
-      "liked_count": 214,
-      "comments_count": 0,
-      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "published_at": "2026-11-28"
-    },
-    {
-      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
-      "liked_count": 6,
-      "comments_count": 0,
-      "url": "https://zenn.dev/bishi/articles/20261130a_article",
-      "published_at": "2026-11-30"
-    },
-    {
-      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
-      "liked_count": 10,
-      "comments_count": 0,
-      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
       "published_at": "2026-12-01"
     },
     {
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "liked_count": 28,
+      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+      "liked_count": 33,
       "comments_count": 0,
-      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
       "published_at": "2026-12-01"
+    },
+    {
+      "title": "android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する",
+      "liked_count": 7,
+      "comments_count": 0,
+      "url": "https://zenn.dev/syarihu/articles/0fc1c752ced34b",
+      "published_at": "2026-12-02"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "points": 884,
-      "num_comments": 437,
-      "url": "https://github.com/QuixiAI/nvdriver"
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "points": 1686,
+      "num_comments": 658,
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "points": 623,
-      "num_comments": 319,
-      "url": "https://cirg.org/statements/1/"
+      "title": "Cryptopocalypse",
+      "points": 717,
+      "num_comments": 391,
+      "url": "https://www.argmin.net/p/cryptopocalypse"
     },
     {
-      "title": "Philip Emanuel Weidmann has died",
-      "points": 506,
-      "num_comments": 226,
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "points": 674,
+      "num_comments": 151,
+      "url": "https://astral.sh/blog/ty-1.0"
     },
     {
-      "title": "We Must Pace the Frontier, Part 2",
-      "points": 500,
-      "num_comments": 994,
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      "title": "Advent of Code 2026",
+      "points": 648,
+      "num_comments": 641,
+      "url": "https://adventofcode.com/"
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "points": 451,
-      "num_comments": 174,
-      "url": "https://www.crowdgpt.net/"
+      "title": "Don't Trust People Who Talk Like This",
+      "points": 511,
+      "num_comments": 224,
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
     },
     {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "points": 413,
-      "num_comments": 275,
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "points": 443,
+      "num_comments": 197,
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
     },
     {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "points": 378,
-      "num_comments": 45,
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "points": 443,
+      "num_comments": 93,
+      "url": "https://deepmind.google/models/gemma/cellgemma/"
     },
     {
-      "title": "A Visual Guide to Agent Harnesses",
-      "points": 288,
-      "num_comments": 48,
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "points": 407,
+      "num_comments": 209,
+      "url": "https://hugo0.com/micromorts"
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "points": 262,
-      "num_comments": 127,
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+      "title": "ATProto's private data protocol is now in beta",
+      "points": 384,
+      "num_comments": 156,
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
     },
     {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "points": 260,
-      "num_comments": 113,
-      "url": "https://usb2shell.com/"
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "points": 379,
+      "num_comments": 181,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     }
   ]
 }
