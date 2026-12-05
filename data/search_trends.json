@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:31:19.018721",
+  "generated_at": "2026-12-05T02:46:25.412734",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -993,10 +993,10 @@
         "gemini 4 argon",
         "gemini 4 carbon",
         "gemini 4 live translate",
-        "gemini 4 live",
         "gemini 4 argon 料金",
         "gemini 4 hydrogen",
         "gemini 4 argon いつから",
+        "gemini 4 live",
         "gemini 4 pro"
       ],
       "title_optimization_opportunities": [],
@@ -1017,17 +1017,17 @@
           ]
         },
         {
-          "query": "gemini 4 live",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "live"
-          ]
-        },
-        {
           "query": "gemini 4 hydrogen",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "hydrogen"
+          ]
+        },
+        {
+          "query": "gemini 4 live",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "live"
           ]
         }
       ]
@@ -1140,8 +1140,8 @@
         "google aiモード",
         "google ai ultra",
         "google ai 無料",
-        "google ai プラン",
         "google aiチャット",
+        "google ai プラン",
         "google ai studio 日本語"
       ],
       "title_optimization_opportunities": [
@@ -1169,17 +1169,17 @@
           ]
         },
         {
-          "query": "google ai プラン",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "プラン"
-          ]
-        },
-        {
           "query": "google aiチャット",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "チャット"
+          ]
+        },
+        {
+          "query": "google ai プラン",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "プラン"
           ]
         },
         {
@@ -1275,14 +1275,14 @@
       "top_suggestions": [
         "search console",
         "search consoleとは",
-        "search console ai 検索",
         "search console ログイン",
         "search console google",
         "search console 使い方",
         "search console api",
         "search consoleの「url検査」",
         "search console で、貴サイトのいくつかの ページ がインデックスに登録されていないことが検出されました。以下がその要因となっています。",
-        "search console ga4 違い"
+        "search console ga4 違い",
+        "search console mcp"
       ],
       "title_optimization_opportunities": [
         {
@@ -1317,13 +1317,6 @@
       ],
       "uncovered_content_gaps": [
         {
-          "query": "search console ai 検索",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "ai"
-          ]
-        },
-        {
           "query": "search console ログイン",
           "intent": "dataset_benchmark",
           "missing_in_body": [
@@ -1348,6 +1341,13 @@
             "検出",
             "以下",
             "要因"
+          ]
+        },
+        {
+          "query": "search console mcp",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "mcp"
           ]
         }
       ]
@@ -2445,71 +2445,71 @@
   ],
   "zenn_daily_trending": [
     {
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "liked_count": 73,
+      "comments_count": 0,
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "published_at": "2026-12-04"
+    },
+    {
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-      "liked_count": 199,
+      "liked_count": 206,
       "comments_count": 2,
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
       "published_at": "2026-11-30"
     },
     {
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "liked_count": 146,
+      "liked_count": 158,
       "comments_count": 2,
-      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
       "published_at": "2026-12-01"
     },
     {
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "liked_count": 82,
-      "comments_count": 0,
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "published_at": "2026-12-02"
-    },
-    {
-      "title": "LLMアプリケーション評価のアンチパターン7選",
-      "liked_count": 68,
-      "comments_count": 2,
-      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "published_at": "2026-12-02"
-    },
-    {
       "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-      "liked_count": 14,
+      "liked_count": 31,
       "comments_count": 0,
       "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
       "published_at": "2026-12-04"
     },
     {
-      "title": "47年前のPCでLLM",
-      "liked_count": 17,
-      "comments_count": 1,
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "published_at": "2026-12-04"
-    },
-    {
-      "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
-      "liked_count": 21,
-      "comments_count": 0,
-      "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
-      "published_at": "2026-12-03"
-    },
-    {
-      "title": "マンションの屋上にStarlinkを置かせてもらった話",
-      "liked_count": 10,
-      "comments_count": 1,
-      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "published_at": "2026-12-04"
-    },
-    {
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "liked_count": 35,
+      "liked_count": 44,
       "comments_count": 0,
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
       "published_at": "2026-12-03"
     },
     {
+      "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
+      "liked_count": 27,
+      "comments_count": 0,
+      "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
+      "published_at": "2026-12-03"
+    },
+    {
+      "title": "47年前のPCでLLM",
+      "liked_count": 26,
+      "comments_count": 3,
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "published_at": "2026-12-04"
+    },
+    {
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "liked_count": 22,
+      "comments_count": 0,
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "published_at": "2026-12-04"
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "liked_count": 70,
+      "comments_count": 2,
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "published_at": "2026-12-02"
+    },
+    {
       "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "liked_count": 11,
+      "liked_count": 13,
       "comments_count": 0,
       "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
       "published_at": "2026-12-04"
@@ -2517,64 +2517,64 @@
   ],
   "hackernews_frontpage": [
     {
-      "title": "Prelude 9B open European model",
-      "points": 899,
-      "num_comments": 231,
-      "url": "https://openeurollm.eu/blog/prelude-announcement"
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "points": 784,
+      "num_comments": 548,
+      "url": "https://an.dywa.ng/ecc.html"
     },
     {
-      "title": "Rex is now available to everyone",
-      "points": 877,
-      "num_comments": 301,
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+      "title": "Intellectual Debt After Generative AI",
+      "points": 491,
+      "num_comments": 345,
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "points": 854,
-      "num_comments": 427,
-      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "points": 427,
+      "num_comments": 157,
+      "url": "https://cleanyour.tv"
     },
     {
-      "title": "Qwen4-35B-A3B",
-      "points": 715,
-      "num_comments": 163,
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "points": 381,
+      "num_comments": 283,
+      "url": "https://blesswrong.com"
     },
     {
-      "title": "How far behind are open-weight models?",
-      "points": 677,
-      "num_comments": 531,
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "points": 603,
-      "num_comments": 294,
-      "url": "https://drawsolve.com/blog/building-with-ai"
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "points": 505,
-      "num_comments": 170,
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
-      "title": "Laravel for COBOL",
-      "points": 440,
-      "num_comments": 150,
-      "url": "https://github.com/pihedy/laravel-cobol"
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "points": 439,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "points": 349,
       "num_comments": 74,
-      "url": "https://tailscale.com/blog/pqc-key-exchange"
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "points": 339,
-      "num_comments": 72,
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      "title": "Claude still falls for old jailbreak exploits",
+      "points": 317,
+      "num_comments": 178,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "title": "Got PQC?",
+      "points": 306,
+      "num_comments": 157,
+      "url": "https://www.gotpqc.com"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "points": 302,
+      "num_comments": 141,
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+    },
+    {
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "points": 302,
+      "num_comments": 136,
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "points": 225,
+      "num_comments": 105,
+      "url": "https://github.com/weavon/weavon"
     }
   ]
 }

@@ -1,12 +1,32 @@
 {
   "query": "Claude Pro Max 5 hour token limit",
   "subreddit": "ClaudeAI",
-  "mined_at": "2026-12-04T10:30:59.164801",
+  "mined_at": "2026-12-05T02:46:15.492853",
   "status": "ok",
-  "total_quantitative_hits": 4,
+  "total_quantitative_hits": 5,
   "reddit_findings": [],
   "hn_findings": [],
   "github_findings": [
+    {
+      "source": "GitHub",
+      "title": "fix: wizard, update progress, detached GUI, safe-mode exit, neil.toml allowlist; session info panel",
+      "url": "https://github.com/urbanisierung/neil/pull/5",
+      "created_at": "2026-12-03",
+      "measurement_count": 11,
+      "extracted_numbers": [
+        "20 ms",
+        "7.35 ms",
+        "80 ms",
+        "2 ms",
+        "10 ms",
+        "2.70 ms",
+        "0.71 ms",
+        "13.5 ms",
+        "2.2 ms",
+        "35.6 ms",
+        "7.6 ms"
+      ]
+    },
     {
       "source": "GitHub",
       "title": "Colab vLLM shoot-out on RedlineBench: K2-Horizon-MoVA-36B-A4B vs Muse-Glimmer-30B vs Qwen3.8-27B (no-think)",
