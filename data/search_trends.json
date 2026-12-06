@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:46:25.412734",
+  "generated_at": "2026-12-06T02:04:00.986560",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -996,8 +996,8 @@
         "gemini 4 argon 料金",
         "gemini 4 hydrogen",
         "gemini 4 argon いつから",
-        "gemini 4 live",
-        "gemini 4 pro"
+        "gemini 4 pro",
+        "gemini 4 いつ"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
@@ -1021,13 +1021,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "hydrogen"
-          ]
-        },
-        {
-          "query": "gemini 4 live",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "live"
           ]
         }
       ]
@@ -2446,135 +2439,135 @@
   "zenn_daily_trending": [
     {
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "liked_count": 73,
+      "liked_count": 171,
       "comments_count": 0,
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
       "published_at": "2026-12-04"
     },
     {
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-      "liked_count": 206,
+      "liked_count": 211,
       "comments_count": 2,
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
       "published_at": "2026-11-30"
     },
     {
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "liked_count": 158,
+      "liked_count": 171,
       "comments_count": 2,
       "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
       "published_at": "2026-12-01"
     },
     {
-      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-      "liked_count": 31,
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "liked_count": 30,
       "comments_count": 0,
-      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-      "published_at": "2026-12-04"
-    },
-    {
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "liked_count": 44,
-      "comments_count": 0,
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "published_at": "2026-12-03"
-    },
-    {
-      "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
-      "liked_count": 27,
-      "comments_count": 0,
-      "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
-      "published_at": "2026-12-03"
-    },
-    {
-      "title": "47年前のPCでLLM",
-      "liked_count": 26,
-      "comments_count": 3,
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "published_at": "2026-12-04"
-    },
-    {
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "liked_count": 22,
-      "comments_count": 0,
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "published_at": "2026-12-04"
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "published_at": "2026-12-05"
     },
     {
       "title": "LLMアプリケーション評価のアンチパターン7選",
-      "liked_count": 70,
+      "liked_count": 72,
       "comments_count": 2,
       "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
       "published_at": "2026-12-02"
     },
     {
-      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "liked_count": 13,
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "liked_count": 17,
       "comments_count": 0,
-      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "published_at": "2026-12-04"
+    },
+    {
+      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+      "liked_count": 15,
+      "comments_count": 0,
+      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+      "published_at": "2026-12-05"
+    },
+    {
+      "title": "47年前のPCでLLM",
+      "liked_count": 32,
+      "comments_count": 3,
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "published_at": "2026-12-04"
+    },
+    {
+      "title": "Skill / MCP と計測でたわむれる",
+      "liked_count": 16,
+      "comments_count": 0,
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "published_at": "2026-12-05"
+    },
+    {
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "liked_count": 29,
+      "comments_count": 1,
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
       "published_at": "2026-12-04"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "points": 784,
-      "num_comments": 548,
-      "url": "https://an.dywa.ng/ecc.html"
+      "title": "Your Attention Costs $100k",
+      "points": 1035,
+      "num_comments": 441,
+      "url": "https://tornikeo.com/your-attention-costs-100k/"
     },
     {
-      "title": "Intellectual Debt After Generative AI",
-      "points": 491,
-      "num_comments": 345,
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "points": 911,
+      "num_comments": 661,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "points": 427,
-      "num_comments": 157,
-      "url": "https://cleanyour.tv"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "points": 551,
+      "num_comments": 280,
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
     },
     {
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "points": 381,
-      "num_comments": 283,
-      "url": "https://blesswrong.com"
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "points": 327,
+      "num_comments": 119,
+      "url": "https://mistral.ai/products/vibe/"
     },
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "points": 349,
-      "num_comments": 74,
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+      "title": "Anthropic is not living up to its ideals",
+      "points": 278,
+      "num_comments": 185,
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
-      "points": 317,
-      "num_comments": 178,
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      "title": "RSS Still Works",
+      "points": 247,
+      "num_comments": 85,
+      "url": "https://toolbox.rss.here.now/"
     },
     {
-      "title": "Got PQC?",
-      "points": 306,
-      "num_comments": 157,
-      "url": "https://www.gotpqc.com"
+      "title": "Why not rewrite ESLint in Rust?",
+      "points": 236,
+      "num_comments": 215,
+      "url": "https://github.com/eslint/eslint/discussions/21626"
     },
     {
-      "title": "An OS with no threads: The Actor Model",
-      "points": 302,
-      "num_comments": 141,
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+      "title": "Yes, P-256 is probably cooked",
+      "points": 226,
+      "num_comments": 113,
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
     },
     {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "points": 302,
-      "num_comments": 136,
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "points": 193,
+      "num_comments": 34,
+      "url": "https://www.openbridge.no"
     },
     {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "points": 225,
-      "num_comments": 105,
-      "url": "https://github.com/weavon/weavon"
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "points": 177,
+      "num_comments": 28,
+      "url": "https://dreamstation.systems/personal/dkimdebian.html"
     }
   ]
 }
