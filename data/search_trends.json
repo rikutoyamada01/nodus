@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:04:00.986560",
+  "generated_at": "2026-12-07T02:16:06.236455",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -92,11 +92,11 @@
         "aiコーディングエージェント",
         "aiコーディングツール",
         "aiコーディング 無料",
-        "aiコーディング おすすめ",
         "aiコーディング やり方",
+        "aiコーディング おすすめ",
+        "aiコーディングエージェントとは",
         "aiコーディング ランキング",
-        "aiコーディングエージェント 無料",
-        "aiコーディングエージェントとは"
+        "aiコーディングエージェント 無料"
       ],
       "title_optimization_opportunities": [
         {
@@ -128,18 +128,18 @@
           ]
         },
         {
+          "query": "aiコーディングエージェントとは",
+          "intent": "question_troubleshoot",
+          "missing_in_title": [
+            "コーディングエージェント"
+          ]
+        },
+        {
           "query": "aiコーディングエージェント 無料",
           "intent": "metric_cost_spec",
           "missing_in_title": [
             "コーディングエージェント",
             "無料"
-          ]
-        },
-        {
-          "query": "aiコーディングエージェントとは",
-          "intent": "question_troubleshoot",
-          "missing_in_title": [
-            "コーディングエージェント"
           ]
         }
       ],
@@ -245,9 +245,9 @@
       "top_suggestions": [
         "cloudflare pages",
         "cloudflare pages 無料枠",
-        "cloudflare pages 使い方",
-        "cloudflare pages 廃止",
         "cloudflare pagesとは",
+        "cloudflare pages 廃止",
+        "cloudflare pages 使い方",
         "cloudflare pages workers 違い",
         "cloudflare pages 料金",
         "cloudflare pages デメリット",
@@ -265,17 +265,17 @@
           ]
         },
         {
-          "query": "cloudflare pages 使い方",
-          "intent": "question_troubleshoot",
-          "missing_in_body": [
-            "方"
-          ]
-        },
-        {
           "query": "cloudflare pages 廃止",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "廃止"
+          ]
+        },
+        {
+          "query": "cloudflare pages 使い方",
+          "intent": "question_troubleshoot",
+          "missing_in_body": [
+            "方"
           ]
         },
         {
@@ -373,12 +373,12 @@
       "total_suggestions": 8,
       "top_suggestions": [
         "deepseek flash v4",
-        "deepseek flash 4.1",
         "deepseek flash v4.1",
+        "deepseek flash 4.1",
         "deepseek flash 1017",
+        "deepseek flash vision",
         "deepseek flash pro",
         "deepseek flash api",
-        "deepseek flash vision",
         "deepseek flash 0731"
       ],
       "title_optimization_opportunities": [
@@ -532,8 +532,8 @@
       "total_suggestions": 10,
       "top_suggestions": [
         "mac デュアルディスプレイ",
-        "mac デュアルディスプレイ 配置が ない",
         "mac デュアルディスプレイ 設定",
+        "mac デュアルディスプレイ 配置が ない",
         "mac デュアルディスプレイ設定 できない",
         "mac デュアルディスプレイ ウィンドウ移動 ショートカット",
         "mac デュアルディスプレイ dock 両方",
@@ -872,8 +872,8 @@
         "esp32-s3-devkitc-1-n8r8",
         "esp32-s3r8",
         "esp32-s3 n16r8",
-        "esp32-s3fn8",
-        "esp32-s3-wroom"
+        "esp32-s3-box-3",
+        "esp32-s3fn8"
       ],
       "title_optimization_opportunities": [
         {
@@ -928,17 +928,17 @@
           ]
         },
         {
+          "query": "esp32-s3-box-3",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "esp32-s3-box-3"
+          ]
+        },
+        {
           "query": "esp32-s3fn8",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "esp32-s3fn8"
-          ]
-        },
-        {
-          "query": "esp32-s3-wroom",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "esp32-s3-wroom"
           ]
         }
       ]
@@ -992,12 +992,12 @@
         "gemini 4",
         "gemini 4 argon",
         "gemini 4 carbon",
+        "gemini 4 live",
         "gemini 4 live translate",
-        "gemini 4 argon 料金",
         "gemini 4 hydrogen",
+        "gemini 4 argon 料金",
         "gemini 4 argon いつから",
-        "gemini 4 pro",
-        "gemini 4 いつ"
+        "gemini 4 pro"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
@@ -1006,6 +1006,13 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "neon"
+          ]
+        },
+        {
+          "query": "gemini 4 live",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "live"
           ]
         },
         {
@@ -1030,21 +1037,20 @@
       "seed": "Gemini API キャッシュ 条件",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 9,
-        "question_troubleshoot": 1
+        "metric_cost_spec": 10
       },
       "total_suggestions": 10,
       "top_suggestions": [
         "gemini api",
         "gemini api key",
         "gemini apiキー",
-        "gemini api 無料",
-        "gemini api 無料枠",
         "gemini api 料金",
+        "gemini api 無料枠",
+        "gemini api 無料",
         "gemini api 無料枠 制限",
         "gemini api モデル",
-        "gemini apiキー 無料",
-        "gemini apiとは"
+        "gemini apiキー 取得方法",
+        "gemini api key 取得方法"
       ],
       "title_optimization_opportunities": [
         {
@@ -1071,18 +1077,18 @@
           ]
         },
         {
-          "query": "gemini api 無料",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "無料"
-          ]
-        },
-        {
           "query": "gemini api 無料枠",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "無料",
             "枠"
+          ]
+        },
+        {
+          "query": "gemini api 無料",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "無料"
           ]
         },
         {
@@ -1095,10 +1101,18 @@
           ]
         },
         {
-          "query": "gemini apiキー 無料",
+          "query": "gemini apiキー 取得方法",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "無料"
+            "取得方法"
+          ]
+        },
+        {
+          "query": "gemini api key 取得方法",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "key",
+            "取得方法"
           ]
         }
       ]
@@ -1132,9 +1146,9 @@
         "google ai plus",
         "google aiモード",
         "google ai ultra",
+        "google ai プラン",
         "google ai 無料",
         "google aiチャット",
-        "google ai プラン",
         "google ai studio 日本語"
       ],
       "title_optimization_opportunities": [
@@ -1162,17 +1176,17 @@
           ]
         },
         {
-          "query": "google aiチャット",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "チャット"
-          ]
-        },
-        {
           "query": "google ai プラン",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "プラン"
+          ]
+        },
+        {
+          "query": "google aiチャット",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "チャット"
           ]
         },
         {
@@ -1272,10 +1286,10 @@
         "search console google",
         "search console 使い方",
         "search console api",
+        "search console mcp",
         "search consoleの「url検査」",
         "search console で、貴サイトのいくつかの ページ がインデックスに登録されていないことが検出されました。以下がその要因となっています。",
-        "search console ga4 違い",
-        "search console mcp"
+        "search console ga4 違い"
       ],
       "title_optimization_opportunities": [
         {
@@ -1317,6 +1331,13 @@
           ]
         },
         {
+          "query": "search console mcp",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "mcp"
+          ]
+        },
+        {
           "query": "search consoleの「url検査」",
           "intent": "metric_cost_spec",
           "missing_in_body": [
@@ -1335,13 +1356,6 @@
             "以下",
             "要因"
           ]
-        },
-        {
-          "query": "search console mcp",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "mcp"
-          ]
         }
       ]
     },
@@ -1350,9 +1364,9 @@
       "seed": "スピーカーフォン 音声認識 精度",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 6,
+        "metric_cost_spec": 7,
         "question_troubleshoot": 2,
-        "comparison": 2
+        "comparison": 1
       },
       "total_suggestions": 10,
       "top_suggestions": [
@@ -1361,11 +1375,11 @@
         "スピーカーフォン おすすめ",
         "スピーカーフォンにするには",
         "スピーカーフォン 使い方",
-        "スピーカーフォン スマホ",
         "スピーカーフォン 小型",
+        "スピーカーフォン スマホ",
+        "スピーカーフォン jabra",
         "スピーカーフォン ヤマハ",
-        "スピーカーフォン 会議用",
-        "スピーカーフォン 一人 用 おすすめ"
+        "スピーカーフォン 会議用"
       ],
       "title_optimization_opportunities": [
         {
@@ -1386,13 +1400,6 @@
       ],
       "uncovered_content_gaps": [
         {
-          "query": "スピーカーフォン スマホ",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "スマホ"
-          ]
-        },
-        {
           "query": "スピーカーフォン 小型",
           "intent": "metric_cost_spec",
           "missing_in_body": [
@@ -1400,17 +1407,24 @@
           ]
         },
         {
+          "query": "スピーカーフォン スマホ",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "スマホ"
+          ]
+        },
+        {
+          "query": "スピーカーフォン jabra",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "jabra"
+          ]
+        },
+        {
           "query": "スピーカーフォン ヤマハ",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "ヤマハ"
-          ]
-        },
-        {
-          "query": "スピーカーフォン 一人 用 おすすめ",
-          "intent": "comparison",
-          "missing_in_body": [
-            "一人"
           ]
         }
       ]
@@ -1502,19 +1516,19 @@
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
         "metric_cost_spec": 7,
-        "question_troubleshoot": 1,
-        "comparison": 2
+        "comparison": 2,
+        "question_troubleshoot": 1
       },
       "total_suggestions": 10,
       "top_suggestions": [
         "llm api",
         "llm api 無料",
-        "llm apiとは",
         "llm api 料金 比較",
+        "llm apiとは",
+        "llm api 無料枠",
         "llm api 料金",
         "llm apiキー",
         "llm api コスパ",
-        "llm api 無料枠",
         "llm api 比較",
         "llm api 安い"
       ],
@@ -1525,6 +1539,14 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "無料"
+          ]
+        },
+        {
+          "query": "llm api 無料枠",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "無料",
+            "枠"
           ]
         },
         {
@@ -1539,14 +1561,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "コスパ"
-          ]
-        },
-        {
-          "query": "llm api 無料枠",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "無料",
-            "枠"
           ]
         },
         {
@@ -1968,13 +1982,13 @@
         "notebooklm ソース 上限",
         "notebooklm ソース ダウンロード",
         "notebooklm ソース",
-        "notebooklm ソース 名前 変更 できない",
         "notebooklm ソース数",
+        "notebooklm ソース 名前 変更 できない",
+        "notebooklm ソース 読み込み 遅い",
         "notebooklm ソース フォルダ分け",
         "notebooklm ソース 画像",
         "notebooklm ソース まとめて削除",
-        "notebooklm ソースとは",
-        "notebooklm ソース 読み込み 遅い"
+        "notebooklm ソースとは"
       ],
       "title_optimization_opportunities": [
         {
@@ -2002,6 +2016,14 @@
           ]
         },
         {
+          "query": "notebooklm ソース 読み込み 遅い",
+          "intent": "question_troubleshoot",
+          "missing_in_body": [
+            "読",
+            "遅"
+          ]
+        },
+        {
           "query": "notebooklm ソース フォルダ分け",
           "intent": "metric_cost_spec",
           "missing_in_body": [
@@ -2013,14 +2035,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "画像"
-          ]
-        },
-        {
-          "query": "notebooklm ソース 読み込み 遅い",
-          "intent": "question_troubleshoot",
-          "missing_in_body": [
-            "読",
-            "遅"
           ]
         }
       ]
@@ -2439,135 +2453,135 @@
   "zenn_daily_trending": [
     {
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "liked_count": 171,
+      "liked_count": 225,
       "comments_count": 0,
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
       "published_at": "2026-12-04"
     },
     {
-      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-      "liked_count": 211,
-      "comments_count": 2,
-      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "published_at": "2026-11-30"
+      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
+      "liked_count": 74,
+      "comments_count": 0,
+      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
+      "published_at": "2026-12-03"
     },
     {
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "liked_count": 171,
-      "comments_count": 2,
-      "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "published_at": "2026-12-01"
+      "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
+      "liked_count": 23,
+      "comments_count": 0,
+      "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
+      "published_at": "2026-12-06"
+    },
+    {
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "liked_count": 16,
+      "comments_count": 0,
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "published_at": "2026-12-06"
     },
     {
       "title": "Claude Code のサブスクリプションで e2e を動かす",
-      "liked_count": 30,
+      "liked_count": 45,
       "comments_count": 0,
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
       "published_at": "2026-12-05"
     },
     {
-      "title": "LLMアプリケーション評価のアンチパターン7選",
-      "liked_count": 72,
-      "comments_count": 2,
-      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "published_at": "2026-12-02"
-    },
-    {
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "liked_count": 17,
-      "comments_count": 0,
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "liked_count": 36,
+      "comments_count": 1,
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
       "published_at": "2026-12-04"
     },
     {
-      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
-      "liked_count": 15,
+      "title": "AIに任せて作った個人ツールたち",
+      "liked_count": 19,
       "comments_count": 0,
-      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-      "published_at": "2026-12-05"
+      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
+      "published_at": "2026-12-06"
     },
     {
       "title": "47年前のPCでLLM",
-      "liked_count": 32,
+      "liked_count": 42,
       "comments_count": 3,
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
       "published_at": "2026-12-04"
     },
     {
-      "title": "Skill / MCP と計測でたわむれる",
-      "liked_count": 16,
+      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+      "liked_count": 24,
       "comments_count": 0,
-      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
       "published_at": "2026-12-05"
     },
     {
-      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-      "liked_count": 29,
-      "comments_count": 1,
-      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
-      "published_at": "2026-12-04"
+      "title": "Skill / MCP と計測でたわむれる",
+      "liked_count": 26,
+      "comments_count": 0,
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "published_at": "2026-12-05"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Your Attention Costs $100k",
-      "points": 1035,
-      "num_comments": 441,
-      "url": "https://tornikeo.com/your-attention-costs-100k/"
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "points": 786,
+      "num_comments": 291,
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "points": 911,
-      "num_comments": 661,
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "title": "LLM UI smells and how to avoid them",
+      "points": 747,
+      "num_comments": 283,
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     },
     {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "points": 551,
-      "num_comments": 280,
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+      "title": "The bitter lesson for agent memory",
+      "points": 571,
+      "num_comments": 178,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
     },
     {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "points": 327,
-      "num_comments": 119,
-      "url": "https://mistral.ai/products/vibe/"
+      "title": "Local models are good enough now",
+      "points": 526,
+      "num_comments": 417,
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
     },
     {
-      "title": "Anthropic is not living up to its ideals",
-      "points": 278,
-      "num_comments": 185,
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "points": 461,
+      "num_comments": 276,
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
     },
     {
-      "title": "RSS Still Works",
-      "points": 247,
-      "num_comments": 85,
-      "url": "https://toolbox.rss.here.now/"
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "points": 434,
+      "num_comments": 71,
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
     },
     {
-      "title": "Why not rewrite ESLint in Rust?",
-      "points": 236,
-      "num_comments": 215,
-      "url": "https://github.com/eslint/eslint/discussions/21626"
+      "title": "I randomly started caring about coconut water",
+      "points": 331,
+      "num_comments": 212,
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
     },
     {
-      "title": "Yes, P-256 is probably cooked",
+      "title": "How Hot Are Mitochondria?",
+      "points": 310,
+      "num_comments": 120,
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
+    },
+    {
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "points": 264,
+      "num_comments": 179,
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
       "points": 226,
-      "num_comments": 113,
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
-    },
-    {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "points": 193,
-      "num_comments": 34,
-      "url": "https://www.openbridge.no"
-    },
-    {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "points": 177,
-      "num_comments": 28,
-      "url": "https://dreamstation.systems/personal/dkimdebian.html"
+      "num_comments": 68,
+      "url": "https://ecdlp.live/"
     }
   ]
 }

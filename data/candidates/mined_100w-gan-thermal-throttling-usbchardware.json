@@ -1,11 +1,24 @@
 {
   "query": "100W GaN thermal throttling",
   "subreddit": "UsbCHardware",
-  "mined_at": "2026-12-06T02:03:43.653231",
+  "mined_at": "2026-12-07T02:15:50.680064",
   "status": "ok",
-  "total_quantitative_hits": 0,
+  "total_quantitative_hits": 1,
   "reddit_findings": [],
-  "hn_findings": [],
+  "hn_findings": [
+    {
+      "source": "HackerNews",
+      "url": "https://news.ycombinator.com/item?id=50785415",
+      "author": "sgarland",
+      "created_at": "2026-12-06",
+      "measurement_count": 3,
+      "extracted_numbers": [
+        "140W",
+        "128 GB",
+        "100W"
+      ]
+    }
+  ],
   "github_findings": [],
   "errors": []
 }
