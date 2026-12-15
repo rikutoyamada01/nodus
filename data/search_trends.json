@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:21:48.523762",
+  "generated_at": "2026-12-15T15:16:30.247913",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -142,23 +142,14 @@
       "seed": "AIエージェント 常駐 VPS ミニPC",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 2
+        "metric_cost_spec": 1
       },
-      "total_suggestions": 2,
+      "total_suggestions": 1,
       "top_suggestions": [
-        "aiエージェント 常駐",
-        "常駐型 aiエージェント"
+        "aiエージェント 常駐"
       ],
       "title_optimization_opportunities": [],
-      "uncovered_content_gaps": [
-        {
-          "query": "常駐型 aiエージェント",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "常駐型"
-          ]
-        }
-      ]
+      "uncovered_content_gaps": []
     },
     {
       "slug": "antigravity-quota-5-hour-weekly-ai-credits-guide",
@@ -359,16 +350,17 @@
       "seed": "DeepSeek Flash 最新 仕様",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 7
+        "metric_cost_spec": 8
       },
-      "total_suggestions": 7,
+      "total_suggestions": 8,
       "top_suggestions": [
-        "deepseek flash v4",
-        "deepseek flash 4.1",
+        "deepseek flash 1214",
         "deepseek flash v4.1",
+        "deepseek flash 4.1",
         "deepseek flash 1017",
         "deepseek flash pro",
         "deepseek flash api",
+        "deepseek flash v4",
         "deepseek flash 0731"
       ],
       "title_optimization_opportunities": [
@@ -387,7 +379,15 @@
           ]
         }
       ],
-      "uncovered_content_gaps": []
+      "uncovered_content_gaps": [
+        {
+          "query": "deepseek flash 1214",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "1214"
+          ]
+        }
+      ]
     },
     {
       "slug": "diy-or-ready-made-total-cost",
@@ -963,8 +963,8 @@
       },
       "total_suggestions": 10,
       "top_suggestions": [
-        "gemini 4 neon",
         "gemini 4 argon",
+        "gemini 4 neon",
         "gemini 4",
         "gemini 4 carbon",
         "gemini 4 hydrogen",
@@ -1099,10 +1099,10 @@
         "google ai plus",
         "google aiモード",
         "google ai ultra",
-        "google ai 無料",
+        "google ai プラン",
+        "google ai エージェント",
         "google ai スタジオ",
-        "google ai pro 半額キャンペーン",
-        "google ai プラン"
+        "google ai pro 半額キャンペーン"
       ],
       "title_optimization_opportunities": [
         {
@@ -1129,6 +1129,20 @@
           ]
         },
         {
+          "query": "google ai プラン",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "プラン"
+          ]
+        },
+        {
+          "query": "google ai エージェント",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "エージェント"
+          ]
+        },
+        {
           "query": "google ai スタジオ",
           "intent": "metric_cost_spec",
           "missing_in_body": [
@@ -1141,13 +1155,6 @@
           "missing_in_body": [
             "半額",
             "キャンペーン"
-          ]
-        },
-        {
-          "query": "google ai プラン",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "プラン"
           ]
         }
       ]
@@ -1165,6 +1172,7 @@
       "total_suggestions": 10,
       "top_suggestions": [
         "colab gpu",
+        "colab gpu 種類",
         "colab gpu 上限",
         "colab gpu 使い方",
         "colab gpu 性能",
@@ -1172,8 +1180,7 @@
         "colab gpu 一覧",
         "colab gpu g4",
         "colab gpu 比較",
-        "colab gpu 繋がらない",
-        "colab gpu 種類"
+        "colab gpu 繋がらない"
       ],
       "title_optimization_opportunities": [
         {
@@ -2394,136 +2401,136 @@
   ],
   "zenn_daily_trending": [
     {
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "liked_count": 85,
+      "comments_count": 0,
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "published_at": "2026-12-14"
+    },
+    {
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "liked_count": 95,
+      "comments_count": 3,
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "published_at": "2026-12-14"
+    },
+    {
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-      "liked_count": 63,
+      "liked_count": 84,
       "comments_count": 2,
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
       "published_at": "2026-12-13"
     },
     {
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "liked_count": 181,
+      "liked_count": 238,
       "comments_count": 0,
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
       "published_at": "2026-12-11"
     },
     {
-      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
-      "liked_count": 144,
-      "comments_count": 1,
-      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "published_at": "2026-12-10"
-    },
-    {
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
-      "liked_count": 107,
+      "liked_count": 115,
       "comments_count": 2,
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
       "published_at": "2026-12-10"
     },
     {
-      "title": "最近の自分の開発スタイルについて",
-      "liked_count": 198,
-      "comments_count": 0,
-      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "published_at": "2026-12-08"
-    },
-    {
-      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-      "liked_count": 23,
+      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
+      "liked_count": 153,
       "comments_count": 1,
-      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "published_at": "2026-12-14"
-    },
-    {
-      "title": "いま、あえて手でコードを書いてみる",
-      "liked_count": 80,
-      "comments_count": 5,
-      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
+      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
       "published_at": "2026-12-10"
     },
     {
-      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
-      "liked_count": 67,
+      "title": "Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話",
+      "liked_count": 17,
       "comments_count": 0,
-      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "published_at": "2026-12-11"
+      "url": "https://zenn.dev/kobao/articles/f94bc10f92f0ef",
+      "published_at": "2026-12-14"
     },
     {
-      "title": "還暦が見えてきたエンジニアの現実",
-      "liked_count": 33,
-      "comments_count": 1,
-      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "published_at": "2026-12-12"
+      "title": "Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する",
+      "liked_count": 12,
+      "comments_count": 0,
+      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1",
+      "published_at": "2026-12-14"
     },
     {
-      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
-      "liked_count": 18,
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "liked_count": 12,
       "comments_count": 0,
-      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "published_at": "2026-12-13"
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "published_at": "2026-12-15"
+    },
+    {
+      "title": "プレゼンテーションの自己紹介に意図を持たせる",
+      "liked_count": 16,
+      "comments_count": 0,
+      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+      "published_at": "2026-12-15"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "points": 589,
-      "num_comments": 187,
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "points": 2269,
+      "num_comments": 964,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "points": 529,
-      "num_comments": 226,
-      "url": "https://gravitylinux.org/blog/m4-release/"
+      "title": "Skydive",
+      "points": 1556,
+      "num_comments": 1331,
+      "url": "https://openai.com/index/meet-skydive/"
     },
     {
-      "title": "First steps on a new server",
-      "points": 521,
-      "num_comments": 240,
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+      "title": "Permission received from Arm to keep running this site",
+      "points": 897,
+      "num_comments": 102,
+      "url": "https://arm.jonpalmisc.com/?date=20261214"
     },
     {
-      "title": "Young viewers are losing interest in AI-made content",
-      "points": 489,
-      "num_comments": 584,
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "points": 775,
+      "num_comments": 359,
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "points": 391,
-      "num_comments": 90,
-      "url": "https://vurt.org/articles/leaving-canonical/"
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "points": 682,
+      "num_comments": 422,
+      "url": "https://status.hashicorp.com"
     },
     {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "points": 358,
-      "num_comments": 150,
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+      "title": "Gemini Agent",
+      "points": 590,
+      "num_comments": 292,
+      "url": "https://gemini.google/overview/agent/"
     },
     {
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "points": 354,
-      "num_comments": 149,
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+      "title": "No home",
+      "points": 498,
+      "num_comments": 196,
+      "url": "https://ethanmarcotte.com/wrote/no-home/"
     },
     {
-      "title": "Ask HN: Best podcasts of 2026?",
-      "points": 335,
-      "num_comments": 384,
-      "url": "https://news.ycombinator.com/item?id=50876124"
+      "title": "Technical Review at Oxide",
+      "points": 451,
+      "num_comments": 148,
+      "url": "https://rfd.shared.oxide.computer/rfd/0801"
     },
     {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "points": 297,
-      "num_comments": 42,
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "points": 407,
+      "num_comments": 134,
+      "url": "https://github.com/ds-kimi/keytremor"
     },
     {
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "points": 289,
-      "num_comments": 100,
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "points": 382,
+      "num_comments": 168,
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
     }
   ]
 }
