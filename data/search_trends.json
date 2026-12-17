@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:26:14.947934",
+  "generated_at": "2026-12-17T01:42:44.744888",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -513,8 +513,8 @@
         "mac デュアルディスプレイ dock 両方",
         "mac デュアルディスプレイ おすすめ",
         "mac デュアルディスプレイ ウィンドウ移動 ショートカット",
-        "mac デュアルディスプレイ 画面移動",
         "mac デュアルディスプレイ 切り替え ショートカット",
+        "mac デュアルディスプレイ 画面移動",
         "mac デュアルディスプレイ 配置"
       ],
       "title_optimization_opportunities": [],
@@ -544,18 +544,18 @@
           ]
         },
         {
-          "query": "mac デュアルディスプレイ 画面移動",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "画面移動"
-          ]
-        },
-        {
           "query": "mac デュアルディスプレイ 切り替え ショートカット",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "切",
             "ショートカット"
+          ]
+        },
+        {
+          "query": "mac デュアルディスプレイ 画面移動",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "画面移動"
           ]
         },
         {
@@ -962,8 +962,8 @@
       },
       "total_suggestions": 10,
       "top_suggestions": [
-        "gemini 4 neon",
         "gemini 4 argon",
+        "gemini 4 neon",
         "gemini 4",
         "gemini 4 carbon",
         "gemini 4 hydrogen",
@@ -1004,8 +1004,8 @@
         "gemini api",
         "gemini apiキー",
         "gemini api key",
-        "gemini api 料金",
         "gemini api 無料枠",
+        "gemini api 料金",
         "gemini api 無料",
         "gemini api 無料枠 制限",
         "gemini api モデル",
@@ -1092,16 +1092,16 @@
       },
       "total_suggestions": 10,
       "top_suggestions": [
-        "google ai studio",
         "google ai",
+        "google ai studio",
         "google ai pro",
         "google ai plus",
         "google aiモード",
-        "google ai ultra",
         "google aiエージェント",
+        "google ai ultra",
         "google ai プラン",
         "google ai pro 半額キャンペーン",
-        "google ai 無料"
+        "google ai スタジオ"
       ],
       "title_optimization_opportunities": [
         {
@@ -1148,6 +1148,13 @@
             "半額",
             "キャンペーン"
           ]
+        },
+        {
+          "query": "google ai スタジオ",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "スタジオ"
+          ]
         }
       ]
     },
@@ -1156,8 +1163,8 @@
       "seed": "Colab GPU CU 何時間",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 7,
-        "question_troubleshoot": 1,
+        "metric_cost_spec": 6,
+        "question_troubleshoot": 2,
         "comparison": 1,
         "dataset_benchmark": 1
       },
@@ -1172,7 +1179,7 @@
         "colab gpu 比較",
         "colab gpu 一覧",
         "colab gpu g4",
-        "colab gpu 繋がらない"
+        "colab gpu 接続できない"
       ],
       "title_optimization_opportunities": [
         {
@@ -1187,6 +1194,13 @@
           "intent": "dataset_benchmark",
           "missing_in_title": [
             "一覧"
+          ]
+        },
+        {
+          "query": "colab gpu 接続できない",
+          "intent": "question_troubleshoot",
+          "missing_in_title": [
+            "接続"
           ]
         }
       ],
@@ -1211,13 +1225,6 @@
           "missing_in_body": [
             "g4"
           ]
-        },
-        {
-          "query": "colab gpu 繋がらない",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "繋"
-          ]
         }
       ]
     },
@@ -1241,8 +1248,8 @@
         "search console 使い方",
         "search console mcp",
         "search consoleの「url検査」",
-        "search console で、貴サイトのいくつかの ページ がインデックスに登録されていないことが検出されました。以下がその要因となっています。",
-        "search console ga4 違い"
+        "search console ga4 違い",
+        "search console で、貴サイトのいくつかの ページ がインデックスに登録されていないことが検出されました。以下がその要因となっています。"
       ],
       "title_optimization_opportunities": [
         {
@@ -1401,26 +1408,18 @@
       "seed": "継続学習 ラベリング 注意点",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 4,
+        "metric_cost_spec": 3,
         "question_troubleshoot": 1
       },
-      "total_suggestions": 5,
+      "total_suggestions": 4,
       "top_suggestions": [
         "継続学習",
         "継続学習とは",
         "継続学習 ai",
-        "継続学習 英語",
         "継続学習制度"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
-        {
-          "query": "継続学習 英語",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "英語"
-          ]
-        },
         {
           "query": "継続学習制度",
           "intent": "metric_cost_spec",
@@ -1655,83 +1654,14 @@
       "seed": "混同行列 見方 改善",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 9,
-        "question_troubleshoot": 1
+        "metric_cost_spec": 1
       },
-      "total_suggestions": 10,
+      "total_suggestions": 1,
       "top_suggestions": [
-        "混同行列",
-        "混同行列とは",
-        "混同行列 評価指標",
-        "混同行列 覚え方",
-        "混同行列 正解率",
-        "混同行列 英語",
-        "混同行列 混合行列",
-        "混同行列 python",
-        "混同行列 f値",
-        "混同行列 多クラス"
+        "混同行列 見方"
       ],
-      "title_optimization_opportunities": [
-        {
-          "query": "混同行列 評価指標",
-          "intent": "metric_cost_spec",
-          "missing_in_title": [
-            "評価指標"
-          ]
-        },
-        {
-          "query": "混同行列 f値",
-          "intent": "metric_cost_spec",
-          "missing_in_title": [
-            "値"
-          ]
-        },
-        {
-          "query": "混同行列 多クラス",
-          "intent": "metric_cost_spec",
-          "missing_in_title": [
-            "多",
-            "クラス"
-          ]
-        }
-      ],
-      "uncovered_content_gaps": [
-        {
-          "query": "混同行列 覚え方",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "覚"
-          ]
-        },
-        {
-          "query": "混同行列 正解率",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "正解率"
-          ]
-        },
-        {
-          "query": "混同行列 英語",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "英語"
-          ]
-        },
-        {
-          "query": "混同行列 混合行列",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "混合行列"
-          ]
-        },
-        {
-          "query": "混同行列 python",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "python"
-          ]
-        }
-      ]
+      "title_optimization_opportunities": [],
+      "uncovered_content_gaps": []
     },
     {
       "slug": "ml-benchmark-data-leakage-group-split-pipeline-guide",
@@ -2369,7 +2299,7 @@
         "wi-fi 7 とは",
         "wi-fi 7 ルーター",
         "wi-fi 7 対応スマホ",
-        "wi-fi 7と6の違い",
+        "wi-fi 7 6 違い",
         "wi-fi 7対応ルーター",
         "wi-fi 7 iphone",
         "wi-fi 7対応",
@@ -2399,135 +2329,135 @@
   "zenn_daily_trending": [
     {
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-      "liked_count": 116,
+      "liked_count": 122,
       "comments_count": 5,
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
       "published_at": "2026-12-14"
     },
     {
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "liked_count": 100,
+      "liked_count": 108,
       "comments_count": 2,
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
       "published_at": "2026-12-14"
     },
     {
+      "title": "E2EをAIに丸投げする前の整備",
+      "liked_count": 37,
+      "comments_count": 0,
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "published_at": "2026-12-16"
+    },
+    {
       "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
-      "liked_count": 32,
+      "liked_count": 38,
       "comments_count": 0,
       "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
       "published_at": "2026-12-15"
     },
     {
-      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-      "liked_count": 88,
-      "comments_count": 2,
-      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "published_at": "2026-12-13"
-    },
-    {
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "liked_count": 249,
+      "liked_count": 257,
       "comments_count": 1,
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
       "published_at": "2026-12-11"
     },
     {
-      "title": "プレゼンテーションの自己紹介に意図を持たせる",
-      "liked_count": 25,
-      "comments_count": 0,
-      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
-      "published_at": "2026-12-15"
+      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+      "liked_count": 92,
+      "comments_count": 2,
+      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+      "published_at": "2026-12-13"
+    },
+    {
+      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
+      "liked_count": 22,
+      "comments_count": 1,
+      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
+      "published_at": "2026-12-16"
     },
     {
       "title": "Go1.28以降は構造体を渡すのが短く書けそう",
-      "liked_count": 19,
+      "liked_count": 24,
       "comments_count": 0,
       "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
       "published_at": "2026-12-16"
     },
     {
-      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
-      "liked_count": 15,
+      "title": "プレゼンテーションの自己紹介に意図を持たせる",
+      "liked_count": 27,
       "comments_count": 0,
-      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
-      "published_at": "2026-12-16"
+      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+      "published_at": "2026-12-15"
     },
     {
-      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
-      "liked_count": 39,
+      "title": "Rustで電卓を作った",
+      "liked_count": 21,
       "comments_count": 0,
-      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "published_at": "2026-12-14"
-    },
-    {
-      "title": "AI駆動開発をチームで適用しきると、仕事の進め方ごと変わった。開発プロセスを再設計するチームハーネス",
-      "liked_count": 13,
-      "comments_count": 0,
-      "url": "https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10",
+      "url": "https://zenn.dev/matcha_445/articles/b3fef2bbde1086",
       "published_at": "2026-12-15"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "points": 2159,
-      "num_comments": 1076,
-      "url": "https://github.com/lostfnm/hotd0g"
+      "title": "The end of Anna's Archive",
+      "points": 2322,
+      "num_comments": 550,
+      "url": "https://annas-archive.gl/"
     },
     {
-      "title": "OpenPilot 1.0",
-      "points": 849,
-      "num_comments": 308,
-      "url": "https://blog.comma.ai/openpilot1.0/"
+      "title": "I don't want your goddamn Claude output",
+      "points": 829,
+      "num_comments": 368,
+      "url": "https://news.ycombinator.com/item?id=50927814"
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "points": 777,
-      "num_comments": 268,
-      "url": "https://openintelligence.foundation/protect-open-models/"
+      "title": "Own Your Phone Initiative",
+      "points": 675,
+      "num_comments": 222,
+      "url": "https://www.ownyourphone.org/"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "points": 639,
-      "num_comments": 143,
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+      "title": "Gemini Titanium",
+      "points": 637,
+      "num_comments": 301,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "points": 429,
-      "num_comments": 151,
-      "url": "https://go.dev/blog/llm-era"
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "points": 430,
+      "num_comments": 112,
+      "url": "https://github.com/saadkamal/opensky"
     },
     {
-      "title": "Gemini Decision 2",
-      "points": 410,
-      "num_comments": 118,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "points": 426,
+      "num_comments": 194,
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
     },
     {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "points": 419,
+      "num_comments": 324,
+      "url": "https://www.allstate.com/serviceupdate"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
       "points": 370,
-      "num_comments": 104,
-      "url": "https://www.health100.com/phr_privacy_policy"
+      "num_comments": 163,
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
     },
     {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "points": 343,
-      "num_comments": 281,
-      "url": "https://news.ycombinator.com/item?id=50908326"
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "points": 321,
+      "num_comments": 94,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
     },
     {
-      "title": "I figured out how to handle cell phones in my classroom",
-      "points": 324,
-      "num_comments": 210,
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
-    },
-    {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "points": 256,
-      "num_comments": 42,
-      "url": "https://github.com/tenderlove/zruby"
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "points": 283,
+      "num_comments": 123,
+      "url": "https://blog.ui.com/article/introducing-unifi-remote"
     }
   ]
 }
