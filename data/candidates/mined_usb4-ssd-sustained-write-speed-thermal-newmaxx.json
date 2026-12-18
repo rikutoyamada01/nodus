@@ -1,12 +1,27 @@
 {
   "query": "USB4 SSD sustained write speed thermal",
   "subreddit": "NewMaxx",
-  "mined_at": "2026-12-17T01:42:33.617309",
+  "mined_at": "2026-12-18T00:12:17.101496",
   "status": "ok",
-  "total_quantitative_hits": 2,
+  "total_quantitative_hits": 3,
   "reddit_findings": [],
   "hn_findings": [],
   "github_findings": [
+    {
+      "source": "GitHub",
+      "title": "Zenbook A16 (UX3607OA/Glymur): internal NVMe caps at ~1.3 GB/s seq read regardless of PCIe link speed (Gen3/4/5), MPS, or SMMU mode",
+      "url": "https://github.com/omacom/omarchy/issues/23193",
+      "created_at": "2026-12-14",
+      "measurement_count": 6,
+      "extracted_numbers": [
+        "1.3 GB/s",
+        "1TB",
+        "7,103 MB/s",
+        "25 ms",
+        "1322MB/s",
+        "39.7GB"
+      ]
+    },
     {
       "source": "GitHub",
       "title": "83UQ0011UK · authoritative single-pass ACRV dossier",
