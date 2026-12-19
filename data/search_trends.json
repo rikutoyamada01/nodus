@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:12:26.455194",
+  "generated_at": "2026-12-19T00:06:49.604288",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -368,7 +368,7 @@
         "deepseek flash pro",
         "deepseek flash v4.1 1017",
         "deepseek flash api",
-        "deepseek flash 1214",
+        "deepseek flash cyber",
         "deepseek flash 0731"
       ],
       "title_optimization_opportunities": [
@@ -389,10 +389,10 @@
       ],
       "uncovered_content_gaps": [
         {
-          "query": "deepseek flash 1214",
+          "query": "deepseek flash cyber",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "1214"
+            "cyber"
           ]
         }
       ]
@@ -966,20 +966,21 @@
       "seed": "Gemini 4 Argon Pro Ultra 違い",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 10
+        "metric_cost_spec": 9,
+        "comparison": 1
       },
       "total_suggestions": 10,
       "top_suggestions": [
         "gemini 4 argon",
         "gemini 4",
         "gemini 4 neon",
+        "gemini 4 helium",
         "gemini 4 carbon",
         "gemini 4 hydrogen",
         "gemini 4 titanium",
+        "gemini 4 helium vs hydrogen",
         "gemini 4 argon 料金",
-        "gemini 4 argon いつから",
-        "gemini 4 helium",
-        "gemini 4 いつ"
+        "gemini 4 argon いつから"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
@@ -988,6 +989,13 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "neon"
+          ]
+        },
+        {
+          "query": "gemini 4 helium",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "helium"
           ]
         },
         {
@@ -1005,10 +1013,12 @@
           ]
         },
         {
-          "query": "gemini 4 helium",
-          "intent": "metric_cost_spec",
+          "query": "gemini 4 helium vs hydrogen",
+          "intent": "comparison",
           "missing_in_body": [
-            "helium"
+            "helium",
+            "vs",
+            "hydrogen"
           ]
         }
       ]
@@ -1023,15 +1033,15 @@
       "total_suggestions": 10,
       "top_suggestions": [
         "gemini api",
-        "gemini apiキー",
         "gemini api key",
+        "gemini apiキー",
         "gemini api 無料枠",
         "gemini api 料金",
+        "gemini api cli",
         "gemini api 無料",
         "gemini api 無料枠 制限",
         "gemini api モデル",
-        "gemini apiキー 取得方法",
-        "gemini api key 取得方法"
+        "gemini apiキー 取得方法"
       ],
       "title_optimization_opportunities": [
         {
@@ -1066,6 +1076,13 @@
           ]
         },
         {
+          "query": "gemini api cli",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "cli"
+          ]
+        },
+        {
           "query": "gemini api 無料",
           "intent": "metric_cost_spec",
           "missing_in_body": [
@@ -1085,14 +1102,6 @@
           "query": "gemini apiキー 取得方法",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "取得方法"
-          ]
-        },
-        {
-          "query": "gemini api key 取得方法",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "key",
             "取得方法"
           ]
         }
@@ -1126,10 +1135,10 @@
         "google ai pro",
         "google ai plus",
         "google aiモード",
-        "google aiエージェント",
         "google ai ultra",
+        "google ai エージェント",
         "google ai プラン",
-        "google ai 無料",
+        "google ai pro 半額キャンペーン",
         "google ai スタジオ"
       ],
       "title_optimization_opportunities": [
@@ -1157,7 +1166,7 @@
           ]
         },
         {
-          "query": "google aiエージェント",
+          "query": "google ai エージェント",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "エージェント"
@@ -1168,6 +1177,14 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "プラン"
+          ]
+        },
+        {
+          "query": "google ai pro 半額キャンペーン",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "半額",
+            "キャンペーン"
           ]
         },
         {
@@ -1955,8 +1972,8 @@
       },
       "total_suggestions": 10,
       "top_suggestions": [
-        "パーソナルaiエージェント",
         "パーソナルai",
+        "パーソナルaiエージェント",
         "パーソナルaiエージェント「muse」",
         "パーソナルaiエージェントとは",
         "パーソナルaiとは",
@@ -2359,135 +2376,135 @@
   "zenn_daily_trending": [
     {
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "liked_count": 51,
+      "liked_count": 190,
       "comments_count": 0,
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
       "published_at": "2026-12-17"
     },
     {
-      "title": "E2EをAIに丸投げする前の整備",
-      "liked_count": 66,
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "liked_count": 50,
       "comments_count": 0,
-      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "published_at": "2026-12-16"
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "published_at": "2026-12-18"
     },
     {
-      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-      "liked_count": 130,
-      "comments_count": 5,
-      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "published_at": "2026-12-14"
+      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+      "liked_count": 37,
+      "comments_count": 0,
+      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+      "published_at": "2026-12-18"
+    },
+    {
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "liked_count": 30,
+      "comments_count": 2,
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "published_at": "2026-12-18"
+    },
+    {
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "liked_count": 13,
+      "comments_count": 0,
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "published_at": "2026-12-18"
+    },
+    {
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "liked_count": 29,
+      "comments_count": 0,
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "published_at": "2026-12-17"
+    },
+    {
+      "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
+      "liked_count": 24,
+      "comments_count": 1,
+      "url": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
+      "published_at": "2026-12-17"
     },
     {
       "title": "自作RDBで学ぶストレージ管理",
-      "liked_count": 21,
+      "liked_count": 35,
       "comments_count": 0,
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
       "published_at": "2026-12-17"
     },
     {
-      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "liked_count": 112,
-      "comments_count": 2,
-      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "published_at": "2026-12-14"
-    },
-    {
-      "title": "今年使ったGo周りの技術スタック",
-      "liked_count": 14,
+      "title": "E2EをAIに丸投げする前の整備",
+      "liked_count": 73,
       "comments_count": 0,
-      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "published_at": "2026-12-17"
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "published_at": "2026-12-16"
     },
     {
       "title": "ローカルLLMのコーディングエージェントを試してみた",
-      "liked_count": 4,
+      "liked_count": 14,
       "comments_count": 0,
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
       "published_at": "2026-12-18"
-    },
-    {
-      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
-      "liked_count": 16,
-      "comments_count": 0,
-      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "published_at": "2026-12-17"
-    },
-    {
-      "title": "GitHub の新機能 PR artifacts を色々試してみた",
-      "liked_count": 18,
-      "comments_count": 0,
-      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
-      "published_at": "2026-12-17"
-    },
-    {
-      "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
-      "liked_count": 21,
-      "comments_count": 0,
-      "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
-      "published_at": "2026-12-17"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Own Your Phone",
-      "points": 1730,
-      "num_comments": 498,
-      "url": "https://www.ownyourphone.org/"
+      "title": "Long Live Anna's Archive",
+      "points": 1101,
+      "num_comments": 298,
+      "url": "https://murugappan.com/long-live-annas-archive/"
     },
     {
-      "title": "Internet Friends",
-      "points": 1662,
-      "num_comments": 332,
-      "url": "https://xkcd.com/3338/"
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "points": 811,
+      "num_comments": 257,
+      "url": "https://project-elyx.github.io/ATor/"
     },
     {
-      "title": "Bill C-22's passage is a generational mistake",
-      "points": 1207,
-      "num_comments": 342,
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+      "title": "Gemini Helium",
+      "points": 578,
+      "num_comments": 469,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "points": 864,
-      "num_comments": 231,
-      "url": "https://mistral.ai/news/mistral-5/"
+      "title": "Anthropic's Rattle Language",
+      "points": 541,
+      "num_comments": 338,
+      "url": "https://github.com/anthropics/rattle"
     },
     {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "points": 778,
-      "num_comments": 447,
-      "url": "https://opencode.ai/changelog/v2.6.0"
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "points": 460,
+      "num_comments": 170,
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
     },
     {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "points": 693,
-      "num_comments": 322,
-      "url": "https://news.ycombinator.com/item?id=50933107"
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "points": 376,
+      "num_comments": 164,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "points": 610,
-      "num_comments": 235,
-      "url": "https://news.ycombinator.com/item?id=50936177"
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "points": 321,
+      "num_comments": 66,
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
     },
     {
-      "title": "Claude Conjectures",
-      "points": 445,
-      "num_comments": 258,
-      "url": "https://www.anthropic.com/conjectures"
+      "title": "The Future of Libjpeg-Turbo",
+      "points": 241,
+      "num_comments": 113,
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
     },
     {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "points": 398,
-      "num_comments": 286,
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"
+      "title": "Muse Glimmer 1.5",
+      "points": 223,
+      "num_comments": 68,
+      "url": "https://dev.meta.ai/models/muse-glimmer"
     },
     {
-      "title": "Unshredding the Epstein Files",
-      "points": 354,
-      "num_comments": 116,
-      "url": "https://thijs.net/posts/epstein-files-unshredded"
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "points": 188,
+      "num_comments": 289,
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
     }
   ]
 }
