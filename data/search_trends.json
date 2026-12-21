@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:44:10.941901",
+  "generated_at": "2026-12-21T00:13:25.690164",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -157,29 +157,47 @@
       "seed": "AIエージェント 常駐 VPS ミニPC",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 1
+        "metric_cost_spec": 2
       },
-      "total_suggestions": 1,
+      "total_suggestions": 2,
       "top_suggestions": [
-        "aiエージェント 常駐"
+        "aiエージェント 常駐",
+        "常駐型 aiエージェント"
       ],
       "title_optimization_opportunities": [],
-      "uncovered_content_gaps": []
+      "uncovered_content_gaps": [
+        {
+          "query": "常駐型 aiエージェント",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "常駐型"
+          ]
+        }
+      ]
     },
     {
       "slug": "antigravity-quota-5-hour-weekly-ai-credits-guide",
       "seed": "Antigravity 利用枠 上限",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 3
+        "metric_cost_spec": 4
       },
-      "total_suggestions": 3,
+      "total_suggestions": 4,
       "top_suggestions": [
         "antigravity 利用枠",
         "antigravity 利用枠 確認",
+        "antigravity gemini 利用枠",
         "google antigravity 利用枠"
       ],
-      "title_optimization_opportunities": [],
+      "title_optimization_opportunities": [
+        {
+          "query": "antigravity gemini 利用枠",
+          "intent": "metric_cost_spec",
+          "missing_in_title": [
+            "gemini"
+          ]
+        }
+      ],
       "uncovered_content_gaps": []
     },
     {
@@ -187,13 +205,14 @@
       "seed": "クラウドバックアップ 復元 料金 比較",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 4
+        "metric_cost_spec": 5
       },
-      "total_suggestions": 4,
+      "total_suggestions": 5,
       "top_suggestions": [
         "クラウドバックアップ 復元",
         "iphone クラウドバックアップ 復元",
         "microsoft authenticator クラウドバックアップ 復元",
+        "キキ navi クラウドバックアップ 復元",
         "ノートン クラウドバックアップ 復元"
       ],
       "title_optimization_opportunities": [],
@@ -211,6 +230,14 @@
           "missing_in_body": [
             "microsoft",
             "authenticator"
+          ]
+        },
+        {
+          "query": "キキ navi クラウドバックアップ 復元",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "キキ",
+            "navi"
           ]
         },
         {
@@ -311,14 +338,13 @@
       "seed": "CO2センサー 自作 eCO2 違い",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 4
+        "metric_cost_spec": 3
       },
-      "total_suggestions": 4,
+      "total_suggestions": 3,
       "top_suggestions": [
         "co2センサー 自作",
         "co2センサー 自作 キット",
-        "co2センサー 自作 ラズパイ",
-        "co2センサー 自作 arduino"
+        "co2センサー 自作 ラズパイ"
       ],
       "title_optimization_opportunities": [
         {
@@ -326,13 +352,6 @@
           "intent": "metric_cost_spec",
           "missing_in_title": [
             "ラズパイ"
-          ]
-        },
-        {
-          "query": "co2センサー 自作 arduino",
-          "intent": "metric_cost_spec",
-          "missing_in_title": [
-            "arduino"
           ]
         }
       ],
@@ -355,7 +374,7 @@
       },
       "total_suggestions": 1,
       "top_suggestions": [
-        "ai コードレビュー 比較"
+        "コードレビュー ai 比較"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": []
@@ -405,8 +424,8 @@
       },
       "total_suggestions": 3,
       "top_suggestions": [
-        "pc 自作 既製品",
         "nas 自作 既製品",
+        "pc 自作 既製品",
         "ゲーミングpc 自作 既製品"
       ],
       "title_optimization_opportunities": [
@@ -437,16 +456,16 @@
       },
       "total_suggestions": 10,
       "top_suggestions": [
-        "docker バックアップ リストア",
         "docker バックアップ 方法",
+        "docker バックアップ リストア",
         "docker volume バックアップ",
         "docker image バックアップ",
-        "docker compose バックアップ",
         "docker ボリューム バックアップ",
+        "docker compose バックアップ",
         "docker desktop バックアップ",
         "growi docker バックアップ",
-        "gitlab docker バックアップ",
-        "redmine docker バックアップ"
+        "redmine docker バックアップ",
+        "gitlab docker バックアップ"
       ],
       "title_optimization_opportunities": [
         {
@@ -487,17 +506,17 @@
           ]
         },
         {
-          "query": "gitlab docker バックアップ",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "gitlab"
-          ]
-        },
-        {
           "query": "redmine docker バックアップ",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "redmine"
+          ]
+        },
+        {
+          "query": "gitlab docker バックアップ",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "gitlab"
           ]
         }
       ]
@@ -586,13 +605,13 @@
         "onnx int8",
         "onnx quantization int8",
         "onnx int8 量化",
-        "onnx int8 calibration",
-        "onnx int8 inference",
         "onnx int8 model",
+        "onnx 量子化 int8",
         "bge m3 onnx int8",
         "kokoro onnx int8",
-        "ultralytics onnx int8",
-        "yolo export onnx int8"
+        "sherpa onnx int8",
+        "yolo export onnx int8",
+        "yolo onnx int8"
       ],
       "title_optimization_opportunities": [
         {
@@ -600,13 +619,6 @@
           "intent": "metric_cost_spec",
           "missing_in_title": [
             "quantization"
-          ]
-        },
-        {
-          "query": "onnx int8 inference",
-          "intent": "metric_cost_spec",
-          "missing_in_title": [
-            "inference"
           ]
         },
         {
@@ -641,10 +653,10 @@
           ]
         },
         {
-          "query": "ultralytics onnx int8",
+          "query": "sherpa onnx int8",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "ultralytics"
+            "sherpa"
           ]
         },
         {
@@ -654,6 +666,13 @@
             "yolo",
             "export"
           ]
+        },
+        {
+          "query": "yolo onnx int8",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "yolo"
+          ]
         }
       ]
     },
@@ -662,15 +681,24 @@
       "seed": "展示会 Wi-Fi 混雑 対策",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 2
+        "metric_cost_spec": 3
       },
-      "total_suggestions": 2,
+      "total_suggestions": 3,
       "top_suggestions": [
+        "展示会 wi-fi",
         "展示会 wi-fi 干渉",
-        "展示会 wi-fi"
+        "wi-fi レンタル 展示会"
       ],
       "title_optimization_opportunities": [],
-      "uncovered_content_gaps": []
+      "uncovered_content_gaps": [
+        {
+          "query": "wi-fi レンタル 展示会",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "レンタル"
+          ]
+        }
+      ]
     },
     {
       "slug": "esp32-c3-s3-c6-which-board-to-choose",
@@ -685,9 +713,9 @@
         "esp32 比較表",
         "esp8266 esp32 比較",
         "stm32 esp32 比較",
+        "ラズパイ pico esp32 比較",
         "rp2040 esp32 比較",
         "rp2350 esp32 比較",
-        "ラズパイ pico esp32 比較",
         "xiao esp32 比較",
         "pico esp32 比較",
         "arduino esp32 比較"
@@ -729,18 +757,25 @@
         "esp32-c6 matter",
         "esp32-c6 matter over thread",
         "esp32-c6 matter thread example",
+        "esp32 c6 matter example",
         "esp32 c6 matter border router",
         "esp32 c6 matter router",
         "esp32 c6 matter over thread example",
         "esp32 c6 matter gateway",
         "esp32 c6 matter device",
-        "esp32 c6 matter thread border router",
-        "esp32-c6 matter controller"
+        "esp32-c6 matter thread border router"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
         {
           "query": "esp32-c6 matter thread example",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "example"
+          ]
+        },
+        {
+          "query": "esp32 c6 matter example",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "example"
@@ -766,13 +801,6 @@
           "missing_in_body": [
             "device"
           ]
-        },
-        {
-          "query": "esp32-c6 matter controller",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "controller"
-          ]
         }
       ]
     },
@@ -787,14 +815,14 @@
       "top_suggestions": [
         "esp32 deepsleep",
         "esp32 deepsleep 消費電力",
-        "esp32 deep sleep external wake up",
-        "esp32 deepsleep rtc",
-        "esp32 deepsleep gpio",
+        "esp32 deep sleep arduino",
         "esp32 deepsleep 復帰",
-        "esp32 deep sleep code",
+        "esp32 deepsleep gpio",
         "esp32 deepsleep 復帰 しない",
-        "esp32 deep sleep consumption",
-        "esp32 deepseek"
+        "esp32 deepsleep rtc",
+        "esp32 deepseek",
+        "esp32 deep sleep wake",
+        "esp32 deep sleep power consumption"
       ],
       "title_optimization_opportunities": [
         {
@@ -803,28 +831,21 @@
           "missing_in_title": [
             "rtc"
           ]
+        },
+        {
+          "query": "esp32 deep sleep wake",
+          "intent": "metric_cost_spec",
+          "missing_in_title": [
+            "wake"
+          ]
         }
       ],
       "uncovered_content_gaps": [
         {
-          "query": "esp32 deep sleep external wake up",
+          "query": "esp32 deep sleep arduino",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "external"
-          ]
-        },
-        {
-          "query": "esp32 deep sleep code",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "code"
-          ]
-        },
-        {
-          "query": "esp32 deep sleep consumption",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "consumption"
+            "arduino"
           ]
         },
         {
@@ -832,6 +853,14 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "deepseek"
+          ]
+        },
+        {
+          "query": "esp32 deep sleep power consumption",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "power",
+            "consumption"
           ]
         }
       ]
@@ -929,17 +958,16 @@
       "seed": "外付けSSD 自作 完成品 比較",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 6,
+        "metric_cost_spec": 5,
         "comparison": 1
       },
-      "total_suggestions": 7,
+      "total_suggestions": 6,
       "top_suggestions": [
         "外付けssd 自作",
         "外付けssd 自作 デメリット",
         "外付けssd 自作 mac",
         "外付けssd 自作 おすすめ",
         "外付けssd 自作pc",
-        "外付けssd 自作 メリット",
         "macbook 外付けssd 自作"
       ],
       "title_optimization_opportunities": [
@@ -965,31 +993,23 @@
       "seed": "Gemini 4 Argon Pro Ultra 違い",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 9,
-        "comparison": 1
+        "metric_cost_spec": 10
       },
       "total_suggestions": 10,
       "top_suggestions": [
         "gemini 4 argon",
         "gemini 4",
-        "gemini 4 helium",
         "gemini 4 neon",
         "gemini 4 carbon",
         "gemini 4 hydrogen",
-        "gemini 4 helium vs hydrogen",
         "gemini 4 argon 料金",
         "gemini 4 argon いつから",
-        "gemini 4 argon 性能"
+        "gemini 4 argon 性能",
+        "gemini 4 いつ",
+        "gemini 4 pro"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
-        {
-          "query": "gemini 4 helium",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "helium"
-          ]
-        },
         {
           "query": "gemini 4 neon",
           "intent": "metric_cost_spec",
@@ -1001,15 +1021,6 @@
           "query": "gemini 4 hydrogen",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "hydrogen"
-          ]
-        },
-        {
-          "query": "gemini 4 helium vs hydrogen",
-          "intent": "comparison",
-          "missing_in_body": [
-            "helium",
-            "vs",
             "hydrogen"
           ]
         }
@@ -1123,7 +1134,7 @@
         "google aiモード",
         "google ai ultra",
         "google ai プラン",
-        "google ai スタジオ",
+        "google ai pro 半額キャンペーン",
         "google ai 無料",
         "google ai エージェント"
       ],
@@ -1159,10 +1170,11 @@
           ]
         },
         {
-          "query": "google ai スタジオ",
+          "query": "google ai pro 半額キャンペーン",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "スタジオ"
+            "半額",
+            "キャンペーン"
           ]
         },
         {
@@ -1451,17 +1463,25 @@
       "seed": "Immich バックアップ 復元 方法",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 4
+        "metric_cost_spec": 5
       },
-      "total_suggestions": 4,
+      "total_suggestions": 5,
       "top_suggestions": [
         "immich バックアップ",
         "immich バックアップ リストア",
+        "immich バックアップ バックグラウンド",
         "immich 自動 バックアップ",
         "immich iphone バックアップ"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
+        {
+          "query": "immich バックアップ バックグラウンド",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "バックグラウンド"
+          ]
+        },
         {
           "query": "immich iphone バックアップ",
           "intent": "metric_cost_spec",
@@ -1601,13 +1621,20 @@
         "磁気式 キーボード おすすめ",
         "磁気式 キーボード自作",
         "磁気式 キーボード デメリット",
-        "磁気式 キーボード ロープロファイル",
+        "磁気式 キーボード 静 電 容量無接点方式",
         "光学式 磁気式 キーボード",
         "キーボード 磁気式 メカニカル 違い",
         "キーボード 磁気式 静電容量",
         "キーボード 静電容量無接点方式 磁気式"
       ],
       "title_optimization_opportunities": [
+        {
+          "query": "磁気式 キーボード 静 電 容量無接点方式",
+          "intent": "metric_cost_spec",
+          "missing_in_title": [
+            "容量無接点方式"
+          ]
+        },
         {
           "query": "キーボード 静電容量無接点方式 磁気式",
           "intent": "metric_cost_spec",
@@ -1622,13 +1649,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "自作"
-          ]
-        },
-        {
-          "query": "磁気式 キーボード ロープロファイル",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "ロープロファイル"
           ]
         },
         {
@@ -1709,11 +1729,11 @@
         "weightedrandomsampler pytorch documentation",
         "weightedrandomsampler documentation",
         "weightedrandomsampler example",
-        "weightedrandomsampler replacement",
         "weightedrandomsampler pytorch example",
         "weightedrandomsampler docs",
-        "weightedrandomsampler shuffle",
-        "weightedrandomsampler torch"
+        "weightedrandomsampler replacement",
+        "weightedrandomsampler torch",
+        "weightedrandomsampler import"
       ],
       "title_optimization_opportunities": [
         {
@@ -1761,10 +1781,10 @@
           ]
         },
         {
-          "query": "weightedrandomsampler shuffle",
+          "query": "weightedrandomsampler import",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "shuffle"
+            "import"
           ]
         }
       ]
@@ -1775,17 +1795,15 @@
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
         "metric_cost_spec": 4,
-        "question_troubleshoot": 1,
-        "dataset_benchmark": 1
+        "question_troubleshoot": 1
       },
-      "total_suggestions": 6,
+      "total_suggestions": 5,
       "top_suggestions": [
         "機械学習 ノイズ除去",
         "機械学習 ノイズ",
         "機械学習 ノイズ付加",
         "機械学習 ノイズとは",
-        "機械学習 ノイズ除去 音声",
-        "機械学習 データ拡張 ノイズの追加"
+        "機械学習 ノイズ除去 音声"
       ],
       "title_optimization_opportunities": [
         {
@@ -1810,14 +1828,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "付加"
-          ]
-        },
-        {
-          "query": "機械学習 データ拡張 ノイズの追加",
-          "intent": "dataset_benchmark",
-          "missing_in_body": [
-            "拡張",
-            "追加"
           ]
         }
       ]
@@ -2045,12 +2055,20 @@
         "text to sql llm",
         "text to sql aws",
         "text to sql langchain",
-        "text to sql snowflake",
-        "text to sql mcp",
         "text to sql agent",
+        "text to sql snowflake",
+        "text to sql ai",
         "text to sql github"
       ],
-      "title_optimization_opportunities": [],
+      "title_optimization_opportunities": [
+        {
+          "query": "text to sql ai",
+          "intent": "metric_cost_spec",
+          "missing_in_title": [
+            "ai"
+          ]
+        }
+      ],
       "uncovered_content_gaps": [
         {
           "query": "text-to-sql rag",
@@ -2074,24 +2092,17 @@
           ]
         },
         {
-          "query": "text to sql snowflake",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "snowflake"
-          ]
-        },
-        {
-          "query": "text to sql mcp",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "mcp"
-          ]
-        },
-        {
           "query": "text to sql agent",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "agent"
+          ]
+        },
+        {
+          "query": "text to sql snowflake",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "snowflake"
           ]
         },
         {
@@ -2108,17 +2119,16 @@
       "seed": "リアルタイム認識 タイミング ズレ",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 7
+        "metric_cost_spec": 6
       },
-      "total_suggestions": 7,
+      "total_suggestions": 6,
       "top_suggestions": [
         "リアルタイム認識af+",
-        "リアルタイム認識af(プラス)",
+        "リアルタイム認識 af プラス",
         "リアルタイム認識af+ 設定",
         "リアルタイム認識af 追いかける瞳af",
-        "sony リアルタイム認識af+",
-        "provoxt リアルタイム認識",
-        "ソニー リアルタイム認識af"
+        "sony リアルタイム認識af",
+        "provoxt リアルタイム認識"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
@@ -2130,7 +2140,7 @@
           ]
         },
         {
-          "query": "リアルタイム認識af(プラス)",
+          "query": "リアルタイム認識 af プラス",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "af",
@@ -2154,7 +2164,7 @@
           ]
         },
         {
-          "query": "sony リアルタイム認識af+",
+          "query": "sony リアルタイム認識af",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "sony",
@@ -2166,14 +2176,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "provoxt"
-          ]
-        },
-        {
-          "query": "ソニー リアルタイム認識af",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "ソニー",
-            "af"
           ]
         }
       ]
@@ -2231,7 +2233,7 @@
         "tailscale subnet router raspberry pi",
         "tailscale subnet routers",
         "tailscale subnet router docker",
-        "tailscale subnet router synology"
+        "tailscale subnet routing"
       ],
       "title_optimization_opportunities": [
         {
@@ -2280,10 +2282,10 @@
           ]
         },
         {
-          "query": "tailscale subnet router synology",
+          "query": "tailscale subnet routing",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "synology"
+            "routing"
           ]
         }
       ]
@@ -2353,136 +2355,136 @@
   ],
   "zenn_daily_trending": [
     {
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "liked_count": 226,
+      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+      "liked_count": 104,
       "comments_count": 0,
+      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+      "published_at": "2026-12-20"
+    },
+    {
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "liked_count": 248,
+      "comments_count": 1,
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
       "published_at": "2026-12-17"
     },
     {
-      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
-      "liked_count": 38,
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "liked_count": 36,
       "comments_count": 0,
-      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "published_at": "2026-12-18"
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "published_at": "2026-12-19"
+    },
+    {
+      "title": "VPNをプロトコルレベルで理解する",
+      "liked_count": 43,
+      "comments_count": 0,
+      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+      "published_at": "2026-12-19"
     },
     {
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "liked_count": 77,
+      "liked_count": 90,
       "comments_count": 0,
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
       "published_at": "2026-12-18"
     },
     {
       "title": "ECS Fargate の踏み台に移行した話",
-      "liked_count": 33,
+      "liked_count": 44,
       "comments_count": 3,
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
       "published_at": "2026-12-18"
     },
     {
-      "title": "VPNをプロトコルレベルで理解する",
-      "liked_count": 19,
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "liked_count": 46,
+      "comments_count": 1,
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "published_at": "2026-12-18"
+    },
+    {
+      "title": "複数プロジェクトを並行で回すときに意識していたこと",
+      "liked_count": 16,
       "comments_count": 0,
-      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
       "published_at": "2026-12-19"
     },
     {
       "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
-      "liked_count": 31,
+      "liked_count": 44,
       "comments_count": 0,
       "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
       "published_at": "2026-12-18"
     },
     {
-      "title": "ローカルLLMのコーディングエージェントを試してみた",
-      "liked_count": 27,
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "liked_count": 5,
       "comments_count": 0,
-      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "published_at": "2026-12-18"
-    },
-    {
-      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
-      "liked_count": 44,
-      "comments_count": 1,
-      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-      "published_at": "2026-12-18"
-    },
-    {
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "liked_count": 41,
-      "comments_count": 2,
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "published_at": "2026-12-18"
-    },
-    {
-      "title": "人に見せるREADMEをもっとリッチにしよう",
-      "liked_count": 11,
-      "comments_count": 0,
-      "url": "https://zenn.dev/9me/articles/a56f10b524878f",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
       "published_at": "2026-12-19"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "points": 1846,
-      "num_comments": 675,
-      "url": "https://twitter.com/mark_k/status/2134189805395120497"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "points": 1567,
-      "num_comments": 393,
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "points": 1048,
-      "num_comments": 309,
-      "url": "https://news.ycombinator.com/item?id=50962809"
-    },
-    {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "points": 931,
-      "num_comments": 322,
+      "points": 1818,
+      "num_comments": 541,
       "url": "https://news.ycombinator.com/item?id=50968353"
     },
     {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "points": 320,
-      "num_comments": 56,
-      "url": "https://news.ycombinator.com/item?id=50968901"
+      "title": "Block Anthropic traffic from your websites",
+      "points": 1361,
+      "num_comments": 577,
+      "url": "https://github.com/LEXUGE/robotic"
     },
     {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "points": 286,
-      "num_comments": 85,
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "points": 651,
+      "num_comments": 329,
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "points": 223,
-      "num_comments": 210,
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "points": 531,
+      "num_comments": 137,
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "points": 168,
-      "num_comments": 87,
-      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege"
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "points": 397,
+      "num_comments": 179,
+      "url": "https://news.ycombinator.com/item?id=50975131"
     },
     {
-      "title": "Don't Pay Claude API Rates",
-      "points": 163,
-      "num_comments": 55,
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "points": 340,
+      "num_comments": 793,
+      "url": "https://news.ycombinator.com/item?id=50977627"
     },
     {
-      "title": "What code looks like when you're blind",
-      "points": 143,
-      "num_comments": 20,
-      "url": "https://quin.fyi/posts/what-code-looks-like.html"
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "points": 337,
+      "num_comments": 104,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "points": 309,
+      "num_comments": 41,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "points": 296,
+      "num_comments": 109,
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt"
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "points": 235,
+      "num_comments": 50,
+      "url": "https://github.com/deepseek-ai/3fs"
     }
   ]
 }
