@@ -1,11 +1,33 @@
 {
   "query": "LiFePO4 power station inverter idle draw UPS ms",
   "subreddit": "SolarDIY",
-  "mined_at": "2026-12-21T00:13:15.126433",
+  "mined_at": "2026-12-22T02:33:34.125525",
   "status": "ok",
-  "total_quantitative_hits": 0,
+  "total_quantitative_hits": 1,
   "reddit_findings": [],
   "hn_findings": [],
-  "github_findings": [],
+  "github_findings": [
+    {
+      "source": "GitHub",
+      "title": "Solar Expert canonical content backlog & daily 5/4/2 evidence — Dot / Prometheus",
+      "url": "https://github.com/Rastty/solar-expert-2/issues/783",
+      "created_at": "2026-12-20",
+      "measurement_count": 12,
+      "extracted_numbers": [
+        "2 v",
+        "12 min",
+        "400W",
+        "3 v",
+        "15w",
+        "9v",
+        "12v",
+        "24v",
+        "12min",
+        "100 W",
+        "500 Wh",
+        "200 W"
+      ]
+    }
+  ],
   "errors": []
 }
