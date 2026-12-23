@@ -1,7 +1,7 @@
 {
   "query": "LLM API TTFT latency p95 throughput variance OpenAI Anthropic Groq",
   "subreddit": "LocalLLaMA",
-  "mined_at": "2026-12-22T02:33:37.462830",
+  "mined_at": "2026-12-23T01:03:41.293139",
   "status": "ok",
   "total_quantitative_hits": 0,
   "reddit_findings": [],
