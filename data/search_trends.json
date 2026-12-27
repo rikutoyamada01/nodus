@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:55:36.076448",
+  "generated_at": "2026-12-27T00:22:56.215525",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -368,20 +368,19 @@
       "seed": "DeepSeek Flash 最新 仕様",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 10
+        "metric_cost_spec": 9
       },
-      "total_suggestions": 10,
+      "total_suggestions": 9,
       "top_suggestions": [
         "deepseek flash v4",
-        "deepseek flash 1214",
         "deepseek flash v4.1",
         "deepseek flash 4.1",
         "deepseek flash strata",
         "deepseek flash pro",
         "deepseek flash v4.1 1017",
-        "deepseek flash 破甲",
         "deepseek flash api",
-        "deepseek flash 0731"
+        "deepseek flash 0731",
+        "deepseek flash 1214"
       ],
       "title_optimization_opportunities": [
         {
@@ -401,13 +400,6 @@
       ],
       "uncovered_content_gaps": [
         {
-          "query": "deepseek flash 1214",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "1214"
-          ]
-        },
-        {
           "query": "deepseek flash strata",
           "intent": "metric_cost_spec",
           "missing_in_body": [
@@ -415,10 +407,10 @@
           ]
         },
         {
-          "query": "deepseek flash 破甲",
+          "query": "deepseek flash 1214",
           "intent": "metric_cost_spec",
           "missing_in_body": [
-            "破甲"
+            "1214"
           ]
         }
       ]
@@ -1051,8 +1043,8 @@
       "total_suggestions": 10,
       "top_suggestions": [
         "gemini api",
+        "gemini api キー",
         "gemini api key",
-        "gemini apiキー",
         "gemini api cli",
         "gemini api 料金",
         "gemini api 無料枠",
@@ -1063,7 +1055,7 @@
       ],
       "title_optimization_opportunities": [
         {
-          "query": "gemini apiキー",
+          "query": "gemini api キー",
           "intent": "metric_cost_spec",
           "missing_in_title": [
             "キー"
@@ -1155,8 +1147,8 @@
         "google aiモード",
         "google ai pro ブラック フライデー",
         "google ai ultra",
-        "google ai スタジオ",
         "google ai pro 半額キャンペーン",
+        "google ai スタジオ",
         "google ai 無料"
       ],
       "title_optimization_opportunities": [
@@ -1192,18 +1184,18 @@
           ]
         },
         {
-          "query": "google ai スタジオ",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "スタジオ"
-          ]
-        },
-        {
           "query": "google ai pro 半額キャンペーン",
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "半額",
             "キャンペーン"
+          ]
+        },
+        {
+          "query": "google ai スタジオ",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "スタジオ"
           ]
         }
       ]
@@ -2379,135 +2371,135 @@
   "zenn_daily_trending": [
     {
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-      "liked_count": 74,
+      "liked_count": 114,
       "comments_count": 0,
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
       "published_at": "2026-12-25"
     },
     {
-      "title": "暗黙知をAIで言語化する",
-      "liked_count": 79,
-      "comments_count": 1,
-      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "published_at": "2026-12-24"
-    },
-    {
-      "title": "さようならRails",
-      "liked_count": 112,
-      "comments_count": 0,
-      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "published_at": "2026-12-22"
-    },
-    {
       "title": "モンスト DB の Aurora 移行奮闘記",
-      "liked_count": 26,
+      "liked_count": 48,
       "comments_count": 0,
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
       "published_at": "2026-12-25"
     },
     {
-      "title": "2026年末、AI コーディング環境の現在地",
-      "liked_count": 63,
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "liked_count": 38,
       "comments_count": 0,
-      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "published_at": "2026-12-24"
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "published_at": "2026-12-26"
     },
     {
-      "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
-      "liked_count": 39,
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "liked_count": 51,
       "comments_count": 0,
-      "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
       "published_at": "2026-12-25"
     },
     {
-      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
-      "liked_count": 95,
-      "comments_count": 0,
-      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "published_at": "2026-12-22"
-    },
-    {
-      "title": "社内でローカルLLMを構築して使ってみた話",
-      "liked_count": 39,
-      "comments_count": 0,
-      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "title": "暗黙知をAIで言語化する",
+      "liked_count": 98,
+      "comments_count": 2,
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
       "published_at": "2026-12-24"
     },
     {
+      "title": "さようならRails",
+      "liked_count": 120,
+      "comments_count": 0,
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "published_at": "2026-12-22"
+    },
+    {
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "liked_count": 19,
+      "liked_count": 44,
       "comments_count": 0,
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
       "published_at": "2026-12-25"
     },
     {
-      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
-      "liked_count": 21,
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "liked_count": 33,
       "comments_count": 0,
-      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "published_at": "2026-12-25"
+    },
+    {
+      "title": "2026年末、AI コーディング環境の現在地",
+      "liked_count": 69,
+      "comments_count": 0,
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "published_at": "2026-12-24"
+    },
+    {
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "liked_count": 49,
+      "comments_count": 0,
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
       "published_at": "2026-12-25"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Freenet 1.0",
-      "points": 680,
-      "num_comments": 219,
-      "url": "https://freenet.org/about/news/freenet-1-0/"
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "points": 1208,
+      "num_comments": 886,
+      "url": "https://news.ycombinator.com/item?id=51061881"
     },
     {
-      "title": "The Grug Brained Developer (2022)",
-      "points": 569,
-      "num_comments": 186,
-      "url": "https://grugbrain.dev/"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "points": 725,
+      "num_comments": 308,
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
     },
     {
-      "title": "Found a backdoor on my NixOS laptop",
-      "points": 508,
-      "num_comments": 391,
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      "title": "Simpler, Faster, Alternative to Nix",
+      "points": 310,
+      "num_comments": 156,
+      "url": "https://namios.dev/#"
     },
     {
-      "title": "Inference Cooperative",
-      "points": 280,
-      "num_comments": 106,
-      "url": "https://docs.inference.coop/"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "points": 239,
+      "num_comments": 55,
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "points": 249,
-      "num_comments": 166,
-      "url": "https://news.ycombinator.com/item?id=51050528"
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "points": 238,
+      "num_comments": 281,
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
     },
     {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "points": 179,
-      "num_comments": 112,
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "points": 222,
+      "num_comments": 63,
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen"
     },
     {
-      "title": "Jev 1.16",
-      "points": 143,
-      "num_comments": 78,
-      "url": "https://typesafe.ai/blog/jev-1-16"
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "points": 193,
+      "num_comments": 86,
+      "url": "https://roughlyhere.com/"
     },
     {
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "points": 127,
-      "num_comments": 43,
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "points": 178,
+      "num_comments": 189,
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
     },
     {
-      "title": "End of an Era",
-      "points": 121,
-      "num_comments": 96,
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "points": 149,
+      "num_comments": 31,
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
     },
     {
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "points": 118,
-      "num_comments": 25,
-      "url": "https://github.com/1c3d1v3r/C-Portify"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "points": 132,
+      "num_comments": 58,
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
     }
   ]
 }
