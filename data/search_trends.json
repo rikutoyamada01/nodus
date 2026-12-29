@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:35:55.813722",
+  "generated_at": "2026-12-29T03:29:01.193187",
   "google_suggest_analysis": [
     {
       "slug": "100w-140w-gan-charger-thermal-throttling-real-world-tests",
@@ -1006,7 +1006,7 @@
         "gemini 4 argon いつから",
         "gemini 4 pro",
         "gemini 4 hydrogen 性能",
-        "gemini 4 neon 2"
+        "gemini 4 いつ"
       ],
       "title_optimization_opportunities": [],
       "uncovered_content_gaps": [
@@ -1030,13 +1030,6 @@
           "missing_in_body": [
             "hydrogen"
           ]
-        },
-        {
-          "query": "gemini 4 neon 2",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "neon"
-          ]
         }
       ]
     },
@@ -1045,20 +1038,21 @@
       "seed": "Gemini API キャッシュ 条件",
       "dominant_market_intent": "metric_cost_spec",
       "intent_distribution": {
-        "metric_cost_spec": 10
+        "metric_cost_spec": 9,
+        "question_troubleshoot": 1
       },
       "total_suggestions": 10,
       "top_suggestions": [
         "gemini api",
         "gemini api key",
         "gemini apiキー",
-        "gemini api cli",
         "gemini api 料金",
         "gemini api 無料枠",
         "gemini api 無料",
         "gemini api 無料枠 制限",
         "gemini api モデル",
-        "gemini apiキー 取得方法"
+        "gemini apiキー 取得方法",
+        "gemini apiとは"
       ],
       "title_optimization_opportunities": [
         {
@@ -1082,13 +1076,6 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "key"
-          ]
-        },
-        {
-          "query": "gemini api cli",
-          "intent": "metric_cost_spec",
-          "missing_in_body": [
-            "cli"
           ]
         },
         {
@@ -1155,8 +1142,8 @@
         "google ai pro ブラック フライデー",
         "google ai ultra",
         "google ai プラン",
-        "google ai pro 半額キャンペーン",
-        "google ai 無料"
+        "google ai スタジオ",
+        "google ai pro 半額キャンペーン"
       ],
       "title_optimization_opportunities": [
         {
@@ -1195,6 +1182,13 @@
           "intent": "metric_cost_spec",
           "missing_in_body": [
             "プラン"
+          ]
+        },
+        {
+          "query": "google ai スタジオ",
+          "intent": "metric_cost_spec",
+          "missing_in_body": [
+            "スタジオ"
           ]
         },
         {
@@ -2378,135 +2372,135 @@
   "zenn_daily_trending": [
     {
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
-      "liked_count": 126,
+      "liked_count": 190,
       "comments_count": 0,
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
       "published_at": "2026-12-26"
     },
     {
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-      "liked_count": 153,
+      "liked_count": 171,
       "comments_count": 0,
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
       "published_at": "2026-12-25"
     },
     {
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "liked_count": 105,
+      "comments_count": 2,
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "published_at": "2026-12-25"
+    },
+    {
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "liked_count": 56,
+      "liked_count": 73,
       "comments_count": 0,
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
       "published_at": "2026-12-27"
     },
     {
-      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-      "liked_count": 75,
-      "comments_count": 0,
-      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "published_at": "2026-12-25"
-    },
-    {
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "liked_count": 66,
-      "comments_count": 0,
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "published_at": "2026-12-25"
-    },
-    {
       "title": "暗黙知をAIで言語化する",
-      "liked_count": 115,
+      "liked_count": 125,
       "comments_count": 2,
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
       "published_at": "2026-12-24"
     },
     {
       "title": "モンスト DB の Aurora 移行奮闘記",
-      "liked_count": 62,
+      "liked_count": 74,
       "comments_count": 0,
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
       "published_at": "2026-12-25"
     },
     {
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "liked_count": 56,
-      "comments_count": 2,
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "liked_count": 83,
+      "comments_count": 0,
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
       "published_at": "2026-12-25"
     },
     {
-      "title": "さようならRails",
-      "liked_count": 124,
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "liked_count": 82,
       "comments_count": 0,
-      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "published_at": "2026-12-22"
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "published_at": "2026-12-25"
     },
     {
-      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-      "liked_count": 50,
+      "title": "2026年末、AI コーディング環境の現在地",
+      "liked_count": 92,
       "comments_count": 0,
-      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "published_at": "2026-12-26"
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "published_at": "2026-12-24"
+    },
+    {
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "liked_count": 62,
+      "comments_count": 0,
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "published_at": "2026-12-25"
     }
   ],
   "hackernews_frontpage": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "points": 927,
-      "num_comments": 423,
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "points": 1880,
+      "num_comments": 545,
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211"
     },
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "points": 586,
-      "num_comments": 46,
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+      "title": "Time to DeClaude",
+      "points": 1345,
+      "num_comments": 294,
+      "url": "https://de-claude.net/"
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "points": 536,
-      "num_comments": 166,
-      "url": "https://eprint.iacr.org/2026/3595"
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "points": 751,
+      "num_comments": 269,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "points": 499,
-      "num_comments": 248,
-      "url": "https://www.nippon.com/en/articles/-/58275"
+      "title": "Claymation with Three.js",
+      "points": 670,
+      "num_comments": 110,
+      "url": "https://github.com/fournarin/claymation"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "points": 441,
-      "num_comments": 181,
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "points": 658,
+      "num_comments": 325,
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "points": 433,
-      "num_comments": 86,
-      "url": "http://chunkofcoal.com/posts/gpu-json/"
+      "title": "OpenSSH 10.7",
+      "points": 526,
+      "num_comments": 144,
+      "url": "https://www.openssh.org/releasenotes.html"
     },
     {
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "points": 362,
-      "num_comments": 369,
-      "url": "https://news.ycombinator.com/item?id=51073273"
+      "title": "Major breach of Ansible's official registry",
+      "points": 470,
+      "num_comments": 110,
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "points": 343,
-      "num_comments": 270,
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      "title": "Fraude – Anthropic Wall of Shame",
+      "points": 434,
+      "num_comments": 89,
+      "url": "https://edison-land.github.io/fraude/?lang=en"
     },
     {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "points": 340,
-      "num_comments": 97,
-      "url": "https://sylvestre.dev/blog/human-mouse-movement"
+      "title": "The Mind of a DeepSeek Engineer",
+      "points": 333,
+      "num_comments": 185,
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "points": 315,
-      "num_comments": 60,
-      "url": "https://tinyapps.org/"
+      "title": "What will enter the public domain in 2027?",
+      "points": 332,
+      "num_comments": 102,
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
     }
   ]
 }
