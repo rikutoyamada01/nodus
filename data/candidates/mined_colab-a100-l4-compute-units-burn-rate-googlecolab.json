@@ -1,7 +1,7 @@
 {
   "query": "Colab A100 L4 compute units burn rate",
   "subreddit": "GoogleColab",
-  "mined_at": "2026-12-31T01:30:00.768379",
+  "mined_at": "2027-01-01T01:47:35.988349",
   "status": "ok",
   "total_quantitative_hits": 2,
   "reddit_findings": [],
@@ -9,7 +9,7 @@
   "github_findings": [
     {
       "source": "GitHub",
-      "title": "M4 · Research — heterogeneous compute/HPC routing, official Colab MCP and resource accounting",
+      "title": "P1/P2 · HPC research — workload qualification, heterogeneous capacity, providers and accounting",
       "url": "https://github.com/PedroMglo/Model-Pool/issues/18",
       "created_at": "2026-12-19",
       "measurement_count": 3,
